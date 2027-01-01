@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   validate:
-    name: Run Skill Validation Gate
+    name: Validate skills on ${{ matrix.os }}
     strategy:
       matrix:
         os: [ubuntu-latest, windows-latest]
@@ -40,7 +40,12 @@ jobs:
       - name: Smoke-test distillation export
         run: npm run export:distillation
 
-      - name: Report result
-        if: always()
-        run: |
-          echo "Validation gate finished. Check the logs above for details."
+  gate:
+    name: Run Skill Validation Gate
+    needs: validate
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Require all matrix checks to pass
+        run: test "${{ needs.validate.result }}" = success
