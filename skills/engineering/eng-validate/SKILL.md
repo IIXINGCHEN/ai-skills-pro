@@ -1,9 +1,13 @@
 ---
 name: eng-validate
-description: "Use when the project tests, build or lint checks need to run with captured results. 项目验证。"
+description: "Use when project checks or independent verification of review fixes are requested. 项目验证。"
 ---
 
 # Validate Project
+
+## Review verification
+
+For `--verify-review` or a request to verify Ultracode findings, follow [independent verification](references/independent-verification.md). Use the tooling discovery below only for relevant authorized checks. The per-ID verdicts and evidence replace the default summary. Return without editing source, tests or previous reports.
 
 Execute multi-tiered validation to verify project health, code quality, test suite status, and build readiness.
 

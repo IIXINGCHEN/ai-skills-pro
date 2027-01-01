@@ -1,9 +1,13 @@
 ---
 name: eng-code-review
-description: "Use when a working tree, staged diff, commit range or repository needs standards and specification review. 通用代码审查。"
+description: "Use when a diff, commit range or repository needs review, including an explicit Ultracode deep review. 通用代码审查。"
 ---
 
 # Code Review
+
+## Profile selection
+
+Keep standard as the default and strict for the existing strict checks. For an explicit Ultracode request or `--profile ultracode`, follow [the numbered review protocol](references/ultracode-review.md) in place of the general report, severity and repair loop below. Accept `--scope diff|staged|repo` or a verified comparison base. Treat unknown profiles and ambiguous scope as unresolved. Report findings only. Editing, saving a report or executing project commands requires matching authorization.
 
 Perform structured, high-signal technical code review with actionable feedback, concrete fix recommendations, and spec conformance verification.
 

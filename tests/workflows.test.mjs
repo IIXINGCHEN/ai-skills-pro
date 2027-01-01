@@ -68,6 +68,116 @@ test('full install links every registered entry to two isolated targets', t => {
   }
 });
 
+function reviewFixture(t) {
+  const base = scratch(t);
+  const cwd = path.join(base, 'project');
+  fs.mkdirSync(cwd);
+  const tool = script('skills/engineering/eng-review-fix/scripts/review-step.mjs');
+  function step(args, status = 0) {
+    const result = spawnSync(process.execPath, [tool, ...args], {
+      cwd, encoding: 'utf8', timeout: 10000,
+      env: { ...process.env, TMPDIR: base, TEMP: base, TMP: base },
+    });
+    assert.equal(result.status, status, result.stderr);
+    return status ? result.stderr : JSON.parse(result.stdout);
+  }
+  return {
+    cwd, step,
+    write: (name, text) => fs.writeFileSync(path.join(cwd, name), text),
+    read: name => fs.readFileSync(path.join(cwd, name), 'utf8'),
+    seal: record => step(['seal', record.dir, record.proof]),
+    restore: (record, status) => step(['restore', record.dir, record.proof], status),
+  };
+}
+
+test('Ultracode uses the existing entries and bundles all review phases', () => {
+  const workflow = resolveSkills(['eng-review-and-fix']);
+  assert.equal(skills.has('ultracode-review'), false);
+  for (const [name, reference] of [
+    ['eng-code-review', 'ultracode-review.md'],
+    ['eng-review-fix', 'controlled-fix.md'],
+    ['eng-validate', 'independent-verification.md'],
+  ]) {
+    assert.ok(instructions(name).includes('references/' + reference));
+    assert.ok(fs.statSync(path.join(workflow.get(name), 'references', reference)).isFile());
+  }
+  assert.ok(workflow.has('eng-completion-gate'));
+  for (const name of ['pipe-ship', 'pipe-harden', 'eng-enterprise-lifecycle', 'eng-review-and-ship']) {
+    assert.match(instructions(name), /--profile ultracode/);
+    const installed = resolveSkills([name]);
+    const link = instructions(name).match(/\]\(([^)]+\/workflow-handoff\.md)\)/)[1];
+    const handoff = path.resolve(installed.get(name), link);
+    assert.equal(handoff, path.join(installed.get('eng-code-review'), 'references', 'workflow-handoff.md'));
+    assert.match(fs.readFileSync(handoff, 'utf8'), /--verify-review/);
+    for (const stage of ['eng-review-fix', 'eng-validate', 'eng-completion-gate']) assert.ok(installed.has(stage));
+    assert.ok(fs.statSync(path.join(installed.get('eng-review-fix'), 'scripts', 'review-step.mjs')).isFile());
+  }
+});
+
+test('two fixes to one file have independent, reversible snapshots', t => {
+  const { write, read, step, seal, restore } = reviewFixture(t);
+  write('draft.txt', 'existing user edits');
+  const first = step(['capture', 'R1-P1-1', 'draft.txt']);
+  write('draft.txt', 'first result');
+  const one = seal(first);
+  const second = step(['capture', 'R1-P1-1-fix2', 'draft.txt']);
+  write('draft.txt', 'second result');
+  const two = seal(second);
+  assert.match(restore(one, 1), /Later edit/);
+  assert.equal(restore(two).restored, 1);
+  assert.equal(read('draft.txt'), 'first result');
+  assert.equal(restore(two).restored, 0);
+  assert.equal(restore(one).restored, 1);
+  assert.equal(read('draft.txt'), 'existing user edits');
+});
+
+test('restore handles created and removed files, preserving the new content', t => {
+  const { cwd, write, read, step, seal, restore } = reviewFixture(t);
+  write('old name', 'prior');
+  const before = step(['capture', 'R2-P0-1', 'old name', 'new name']);
+  assert.equal(before.files[1].hash, null);
+  fs.unlinkSync(path.join(cwd, 'old name'));
+  write('new name', 'created');
+  const after = seal(before);
+  assert.equal(restore(after).restored, 2);
+  assert.equal(read('old name'), 'prior');
+  assert.equal(fs.existsSync(path.join(cwd, 'new name')), false);
+  const saved = fs.readdirSync(before.dir).find(item => item.startsWith('created-'));
+  assert.equal(fs.readFileSync(path.join(before.dir, saved), 'utf8'), 'created');
+});
+
+test('a later edit or damaged backup stops the entire restore before writing', t => {
+  const { write, read, step, seal, restore } = reviewFixture(t);
+  write('a', 'one');
+  write('b', 'two');
+  const before = step(['capture', 'R1-P2-1', 'a', 'b']);
+  write('a', 'updated');
+  write('b', 'changed');
+  const after = seal(before);
+  write('b', 'external');
+  assert.match(restore(after, 1), /Later edit/);
+  assert.equal(read('a'), 'updated');
+  assert.equal(read('b'), 'external');
+  write('b', 'changed');
+  fs.writeFileSync(path.join(before.dir, '1'), 'damaged');
+  assert.match(restore(after, 1), /Damaged backup/);
+  assert.equal(read('a'), 'updated');
+  assert.match(restore({ ...after, proof: 'invalid' }, 1), /proof mismatch/);
+});
+
+test('snapshot rejects ambiguous IDs, duplicate paths and linked paths', t => {
+  const { cwd, step } = reviewFixture(t);
+  for (const id of ['P0-1', 'R0-P1-1', 'R1-P7-1', 'R1-P1-1-fix1']) {
+    assert.match(step(['capture', id, 'a'], 1), /full finding ID/);
+  }
+  assert.match(step(['capture', 'R1-P0-1', '../a'], 1), /project-relative/);
+  assert.match(step(['capture', 'R1-P0-1', 'a', 'a'], 1), /Duplicate/);
+  const data = path.join(cwd, 'data');
+  fs.mkdirSync(data);
+  fs.symlinkSync(data, path.join(cwd, 'linked'), windows ? 'junction' : 'dir');
+  assert.match(step(['capture', 'R1-P0-1', 'linked/a'], 1), /Linked path/);
+});
+
 function instructions(name) {
   return fs.readFileSync(script(skills.get(name).dir + '/SKILL.md'), 'utf8');
 }

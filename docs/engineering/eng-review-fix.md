@@ -14,14 +14,4 @@
 </details>
 
 <!-- usage -->
-## What it does
-
-Systematically applies fixes for issues identified in code review reports with automated regression tests.
-
-## When to reach for it
-
-Type /eng-review-fix, or the agent reaches for it after review reports are generated.
-
-## Where it fits
-
-Consumes findings from eng-code-review and feeds back into eng-validate.
+For a numbered review, provide the source report and the approved IDs. Each ID receives a separate snapshot, scoped change and verification record. See [controlled fixes](../../skills/engineering/eng-review-fix/references/controlled-fix.md) and [recovery](../../skills/engineering/eng-review-fix/references/rollback.md).

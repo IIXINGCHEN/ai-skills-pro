@@ -3,11 +3,12 @@
 [任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-review-and-fix/SKILL.md) · 手动调用
 
 <details>
-<summary>关联技能（3）</summary>
+<summary>关联技能（4）</summary>
 
 - [eng-review-fix](../../skills/engineering/eng-review-fix/SKILL.md)
 - [eng-code-review](../../skills/engineering/eng-code-review/SKILL.md)
 - [eng-validate](../../skills/engineering/eng-validate/SKILL.md)
+- [eng-completion-gate](../../skills/engineering/eng-completion-gate/SKILL.md)
 
 </details>
 

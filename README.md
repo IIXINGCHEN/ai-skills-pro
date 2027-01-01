@@ -1,6 +1,6 @@
 # AI Skills Pro
 
-> Choose a skill for one task or install a workflow with its dependencies. Release candidate **2.4.0-rc.1** includes **94 skills** across 9 categories. Hosts may invoke 50 automatically. The other 44 require manual selection.
+> Choose a skill for one task or install a workflow with its dependencies. Release candidate **2.5.0-rc.1** includes **94 skills** across 9 categories. Hosts may invoke 50 automatically. The other 44 require manual selection.
 
 [Skill catalog](CATALOG.md) · [简体中文](README.zh-CN.md) · [Changes and migration](CHANGELOG.md)
 
@@ -68,6 +68,18 @@ claude plugin list
 ~~~
 
 Confirm the plugin is enabled. Reopen Claude Code in your target project and type `/ai-skills-pro:research` followed by your question. For staged development, run `/ai-skills-pro:pipe-ship feature-name` with a short name for your feature.
+
+## Ultracode review
+
+Use the existing entries for a deep review. These are three separate requests to the host. Replace the example IDs. Claude Code uses the `/` prefix; in Codex invoke the skill with `$` and include the arguments in your request.
+
+~~~text
+/eng-code-review --profile ultracode --scope repo
+/eng-review-fix R1-P1-1 R1-P2-1
+/eng-validate --verify-review
+~~~
+
+Start read-only, approve specific findings from the same report, then verify the changes. Bulk fixes exclude P5 and P6 by default. A second fix needs fresh approval. Install the full flow with `--skill eng-review-and-fix`. See [fix and recovery](docs/engineering/eng-review-fix.md).
 
 ## Running and resuming
 

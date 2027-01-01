@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Feature delivery
 
+For an explicit --profile ultracode request, use the [numbered review handoff](../../engineering/eng-code-review/references/workflow-handoff.md) at the review stage.
+
 Use one run per feature. The default outcome is a verified local working tree. Select delivery or deployment only when requested. A run identifier, tracker selection or past approval grants no permission to commit, publish, push, merge or deploy.
 
 ## Run contract

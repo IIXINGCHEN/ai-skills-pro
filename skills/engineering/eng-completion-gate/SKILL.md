@@ -1,9 +1,13 @@
 ---
 name: eng-completion-gate
-description: "Use when completed work needs an evidence-based verdict against acceptance criteria. 交付验收。"
+description: "Use when completed work or numbered review fixes need an evidence-based verdict against acceptance criteria. 交付验收。"
 ---
 
 # Completion Gate
+
+## Numbered review evidence
+
+For an Ultracode run, reconcile every approved ID and its follow-ups against the latest reviewed revision. A mandatory check that failed, is stale or is missing, a pending second fix, an unverified approved item or an unresolved blocking defect yields BLOCKED. Only a documented, explicitly accepted nonblocking residual risk with passing mandatory checks can yield DONE-WITH-ACCEPTED-RISKS. Exclude unselected P5/P6 suggestions and observations from the required set. DONE requires verified passes on the applicable candidate. Report the review scope separately from the delivery scope.
 
 The final arbiter before any work is declared complete. Every completion claim must survive an evidence audit: claims without verifiable artifacts are rejected, never accepted on assertion.
 

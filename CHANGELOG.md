@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.0-rc.1 (local, unreleased)
+
+- Add the Ultracode review profile, per-ID approval and recovery, and evidence-based verification to the existing workflows.
+- Integration follows the supplied ultracode-review 2.7.4 workflow with local instructions and a project-specific snapshot utility.
+
 ## 2.4.0-rc.1 (local, unreleased)
 
 - Verify workflow dependencies and require evidence before delivery.

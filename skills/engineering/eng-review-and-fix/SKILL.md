@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Review and repair local changes
 
+For an explicit --profile ultracode request, use the [numbered review handoff](../eng-code-review/references/workflow-handoff.md) at the review stage.
+
 Confirm the review boundary and the requested fixes. Use a local report in the agreed project location. Preserve existing work. Keep commits, push, publication and deployment outside this workflow.
 
 1. Inspect the current diff using [eng-code-review](../eng-code-review/SKILL.md). Give each finding a location, severity and reproduction or verification method.
@@ -15,4 +17,4 @@ Confirm the review boundary and the requested fixes. Use a local report in the a
 
 ## Completion
 
-Record each finding as resolved with evidence, deferred by explicit decision, or disproved by a reproducible check. Report [ALL RESOLVED] only when every required check passes and all findings are resolved or disproved. Report [PARTIAL] for accepted deferrals and [BLOCKED] for missing or failing mandatory checks. Include actual commands and any unverified paths.
+Record each finding as resolved with evidence, deferred by explicit decision, or disproved by a reproducible check. Report [ALL RESOLVED] only when every required check passes and all findings are resolved or disproved. Report [PARTIAL] for accepted deferrals and [BLOCKED] for missing or failing mandatory checks. Include actual commands and any unverified paths. Use [eng-completion-gate](../eng-completion-gate/SKILL.md) when a delivery verdict is requested; a local repair summary does not grant release approval.

@@ -153,12 +153,12 @@
       {
         "name": "eng-code-review",
         "title": "通用代码审查",
-        "when": "a working tree, staged diff, commit range or repository needs standards and specification review"
+        "when": "a diff, commit range or repository needs review, including an explicit Ultracode deep review"
       },
       {
         "name": "eng-review-fix",
         "title": "审查项修复",
-        "when": "a list of confirmed review findings is ready for remediation",
+        "when": "confirmed findings or approved Ultracode IDs need scoped fixes",
         "requires": ["eng-code-review", "eng-analyze-codebase", "eng-adversarial-audit", "eng-hardening-review", "eng-validate"]
       },
       {
@@ -184,12 +184,12 @@
       {
         "name": "eng-validate",
         "title": "项目验证",
-        "when": "the project tests, build or lint checks need to run with captured results"
+        "when": "project checks or independent verification of review fixes are requested"
       },
       {
         "name": "eng-completion-gate",
         "title": "交付验收",
-        "when": "completed work needs an evidence-based verdict against acceptance criteria"
+        "when": "completed work or numbered review fixes need an evidence-based verdict against acceptance criteria"
       },
       {
         "name": "eng-destructive-safety-gate",
@@ -234,7 +234,7 @@
         "title": "存量项目整治",
         "when": "an existing project needs scoped repairs, branch checks and an approved merge",
         "manual": true,
-        "requires": ["eng-adversarial-audit", "eng-code-review", "eng-hardening-review", "eng-review-fix", "eng-validate"]
+        "requires": ["eng-adversarial-audit", "eng-code-review", "eng-hardening-review", "eng-review-fix", "eng-validate", "eng-completion-gate"]
       },
       {
         "name": "eng-onboarding-audit-lifecycle",
@@ -269,7 +269,7 @@
         "title": "循环审查修复",
         "when": "the user wants iterative review and repair up to a verified local result",
         "manual": true,
-        "requires": ["eng-review-fix", "eng-code-review", "eng-validate"]
+        "requires": ["eng-review-fix", "eng-code-review", "eng-validate", "eng-completion-gate"]
       },
       {
         "name": "eng-review-and-ship",

@@ -1,5 +1,5 @@
 interface:
   display_name: "项目验证"
-  short_description: "The project tests, build or lint checks need to run with captured results"
+  short_description: "Project checks or independent verification of review fixes are requested"
 policy:
   allow_implicit_invocation: true
