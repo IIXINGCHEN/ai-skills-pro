@@ -1,6 +1,6 @@
 ---
 name: vis-amber-glass
-description: "Build a landing page in the warm-amber dark-glass style: deep warm-black backgrounds, one amber accent, floating glass pill nav, 24px+ radius cards, texture plus glow lighting, marquee / orbit / shiny-sweep motion. Use when the user asks for a premium dark SaaS, API or product landing page in this visual language, or names 'amber glass'. Pure layout and token system; contains no brand content."
+description: "Use when the user specifically requests a dark amber glass landing page. 琥珀玻璃落地页。"
 ---
 
 # Amber Glass

@@ -1,15 +1,17 @@
+# 视频镜头分析 · /vis-reverse-video
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/vis-reverse-video/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Reverse engineers a finished video (link or file) into how it was made and how to remake it: a generation-method verdict (AI video model vs code rendering vs hybrid), a shot-by-shot table with verbatim on-screen text, a visual style profile, and two reusable prompts (a 50-character one-liner and a full paste-ready version). Includes a frame-acquisition playbook for risk-controlled hosts such as Bilibili.
 
 ## When to reach for it
 
-Type /vis-reverse-video, or the agent reaches for it when the user shares a video and asks how it was generated, wants its prompts extracted, or wants to recreate its style.
+Type /vis-reverse-video when the user shares a video and asks how it was generated, wants its prompts extracted, or wants to recreate its style.
 
 ## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 **Can it download videos from Bilibili?**
 Direct download from datacenter IPs is blocked by risk control. The skill instead drives a real browser to capture metadata and a 10-second-interval screenshot sequence, then analyzes the frames.

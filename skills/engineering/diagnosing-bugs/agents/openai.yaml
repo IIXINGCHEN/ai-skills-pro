@@ -1,3 +1,5 @@
 interface:
-  display_name: "Diagnosing Bugs"
-  short_description: "Diagnose hard bugs and regressions"
+  display_name: "疑难排查"
+  short_description: "A hard-to-reproduce defect requires systematic hypothesis testing"
+policy:
+  allow_implicit_invocation: true

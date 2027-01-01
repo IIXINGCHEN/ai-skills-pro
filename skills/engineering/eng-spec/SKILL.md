@@ -1,6 +1,6 @@
 ---
 name: eng-spec
-description: Freeze requirements into executable specifications. Use when a change needs explicit contracts, acceptance criteria, or a stable input for planning.
+description: "Use when a feature needs requirements, design and a verification checklist under specs/. 工程规格。"
 ---
 
 # Spec-Driven Development (SDD)

@@ -1,3 +1,5 @@
 interface:
-  display_name: "Reverse Engineer Video"
-  short_description: "Deconstruct a video into generation method, shot table, style profile, and reusable prompts"
+  display_name: "视频镜头分析"
+  short_description: "A supplied video needs shot timing, framing and visual technique analysis"
+policy:
+  allow_implicit_invocation: true

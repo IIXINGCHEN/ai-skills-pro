@@ -1,3 +1,8 @@
+# 换个方式解释 · /wait-what
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/wait-what/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## What it does
 
 Recovery skill: when the last message didn't land, it re-pitches with context in ASD-STE100 Simplified Technical English and the repo's ubiquitous language.
@@ -5,11 +10,6 @@ Recovery skill: when the last message didn't land, it re-pitches with context in
 ## When to reach for it
 
 Type /wait-what when communication broke down and the last message needs a clean re-pitch.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

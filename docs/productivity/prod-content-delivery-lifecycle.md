@@ -1,3 +1,15 @@
+# 内容交付 · /prod-content-delivery-lifecycle
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prod-content-delivery-lifecycle/SKILL.md) · 手动调用
+
+<details>
+<summary>关联技能（1）</summary>
+
+- [prod-briefing-loop](../../skills/productivity/prod-briefing-loop/SKILL.md)
+
+</details>
+
+<!-- usage -->
 ## What it does
 
 Runs the content delivery pipeline automatically: Briefing Loop clarification with human sign-off, draft generation, Gap Review self-audit, revision, and delivery record archival.
@@ -5,11 +17,6 @@ Runs the content delivery pipeline automatically: Briefing Loop clarification wi
 ## When to reach for it
 
 Type /prod-content-delivery-lifecycle when producing articles, proposals, or documents that need alignment rigor without manual command re-entry.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

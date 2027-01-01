@@ -1,6 +1,6 @@
 ---
 name: prod-mine-keywords
-description: Discover and evaluate breakout AI search keywords within the past 7 days for Google SEO, tool building, and micro-SaaS opportunities. Use when researching emerging AI trends, identifying keyword demand spikes, or evaluating standalone SEO site potential.
+description: "Use when search interest in an AI topic needs evidence and keyword prioritization. 关键词调研。"
 ---
 
 # Mine AI Keywords (Google SEO Trend Miner)

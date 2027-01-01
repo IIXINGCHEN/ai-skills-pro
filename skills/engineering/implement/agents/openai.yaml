@@ -1,5 +1,5 @@
 interface:
-  display_name: "Implement"
-  short_description: "Build work from a spec or tickets"
+  display_name: "单项实现"
+  short_description: "The user selects a standalone task or specific ticket for implementation"
 policy:
   allow_implicit_invocation: false

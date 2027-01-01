@@ -1,6 +1,6 @@
 ---
 name: prod-execution-report
-description: Generate a post-implementation retrospective report detailing changes, test results, divergences from the plan, and lessons learned. Use after completing a feature implementation.
+description: "Use when a completed implementation needs a record of plan deviations and verification evidence. 实施报告。"
 ---
 
 # Execution Report

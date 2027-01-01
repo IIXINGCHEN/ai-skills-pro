@@ -1,20 +1,22 @@
+# 产品需求文档 · /prod-create-prd
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prod-create-prd/SKILL.md) · 可自动调用
+
+<details>
+<summary>关联技能（1）</summary>
+
+- [prod-briefing-loop](../../skills/productivity/prod-briefing-loop/SKILL.md)
+
+</details>
+
+<!-- usage -->
 ## What it does
 
 Transforms high-level concepts and user conversations into a formal Product Requirements Document.
 
 ## When to reach for it
 
-Type /prod-create-prd, or the agent reaches for it when planning new products or features.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
-
-## It's working if
-
-- The skill executes with clear step-by-step progress and verifiable completion gates.
-- Intermediate artifacts or inspection commands are visible and eng-validated before moving to the next stage.
+Type /prod-create-prd when planning new products or features.
 
 ## Where it fits
 

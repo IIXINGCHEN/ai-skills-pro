@@ -1,3 +1,5 @@
 interface:
-  display_name: "Analyze Codebase"
-  short_description: "Analyze architecture, topology, and dependency graphs"
+  display_name: "架构梳理"
+  short_description: "A repository needs a map of dependencies, layers and coupling"
+policy:
+  allow_implicit_invocation: true

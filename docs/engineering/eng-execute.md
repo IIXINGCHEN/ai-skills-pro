@@ -1,3 +1,8 @@
+# 按计划开发 · /eng-execute
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-execute/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Systematically implements tasks from an approved plan in strict dependency order with step-by-step verification.
@@ -6,16 +11,6 @@ Systematically implements tasks from an approved plan in strict dependency order
 
 Type /eng-execute, or the agent reaches for it to implement tasks from a plan file.
 
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
-
-## It's working if
-
-- The skill executes with clear step-by-step progress and verifiable completion gates.
-- Intermediate artifacts or inspection commands are visible and eng-validated before moving to the next stage.
-
 ## Where it fits
 
-Follows eng-plan and precedes alidate.
+Follows eng-plan and precedes eng-validate.

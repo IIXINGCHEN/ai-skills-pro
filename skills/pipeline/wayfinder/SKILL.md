@@ -1,13 +1,16 @@
 ---
 name: wayfinder
-description: "A loose idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the destination isn't visible yet. Wayfinding is about finding that way, not charging at the destination."
+description: "Use when work spans several sessions and the user needs a dependency map. 复杂任务地图。"
+disable-model-invocation: true
 ---
-
-
 
 A loose idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Wayfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the repo's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
 
 The destination varies per effort, and naming it is the first act of charting: it shapes every ticket. It might be a spec to hand off and iterate on, a decision to lock before planning starts, or a change made in place like a data-structure migration. The map is domain-agnostic: engineering work, course content, whatever fits the shape.
+
+## Tracker and execution scope
+
+Identify each ticket by title and reference. Resolve only ready decisions. Use fresh context for background research where supported, or work serially. Link supporting prototypes to the decision. Keep state changes local unless authorized to post, update or close issues. Before closing a decision, record the answer and update its context pointer in the map.
 
 ## Plan, don't do
 
@@ -23,7 +26,7 @@ The map is a single issue on this repo's issue tracker, labelled `wayfinder:map`
 
 The map is an **index**, not a store. It lists the decisions made and points at the tickets that hold their detail; a decision lives in exactly one place, its ticket, so the map never restates it, only gists it and links.
 
-**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** The issue tracker should have been provided to you. If not, ask the user to complete the equivalent manual initialization first, the `/setup-matt-pocock-skills` setup skill is third-party and not bundled here. Consult the tracker doc's "Wayfinding operations" section for how _this_ repo expresses them. If no tracker has been provided, default to the local-markdown tracker: one markdown file per ticket under `.scratch/<slug>/issues/` (same convention as `to-tickets`).
+**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** The issue tracker should have been provided to you. Consult the tracker doc's "Wayfinding operations" section for how _this_ repo expresses them. If no tracker has been provided, default to the local-markdown tracker: one markdown file per ticket under `.scratch/<slug>/issues/` (same convention as `to-tickets`).
 
 ### The map body
 

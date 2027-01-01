@@ -1,3 +1,8 @@
+# 智能体文档 · /writing-for-agents
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/writing-for-agents/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Reference for writing any document an agent consumes, a skill, an `AGENTS.md`/`CLAUDE.md`, a pointer doc. Covers context pointers, context vs cognitive load budgets, information hierarchy, completion criteria that prevent early exits, and pruning no-op instructions.
@@ -5,11 +10,6 @@ Reference for writing any document an agent consumes, a skill, an `AGENTS.md`/`C
 ## When to reach for it
 
 Type /writing-for-agents when creating or rewriting a skill, `AGENTS.md`, or any agent-facing document.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

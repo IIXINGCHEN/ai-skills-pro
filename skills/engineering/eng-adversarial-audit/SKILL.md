@@ -1,6 +1,6 @@
 ---
 name: eng-adversarial-audit
-description: Perform adversarial code and architecture audits. Use for security vulnerabilities, concurrency risks, threat analysis, or mission-critical systems.
+description: "Use when a design review needs independent scrutiny of documented trust assumptions. 设计假设复核。"
 ---
 
 # Adversarial Code Audit & Architecture Diagnosis

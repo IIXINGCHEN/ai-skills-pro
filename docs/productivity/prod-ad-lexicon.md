@@ -1,3 +1,15 @@
+# 海报文案 · /prod-ad-lexicon
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prod-ad-lexicon/SKILL.md) · 可自动调用
+
+<details>
+<summary>关联技能（1）</summary>
+
+- [prod-ad-brief](../../skills/productivity/prod-ad-brief/SKILL.md)
+
+</details>
+
+<!-- usage -->
 ## What it does
 
 Translates a frozen Ad Brief and Style Spec into exact words: a Copy Lock of seven length-bounded poster fields checked against PRC Advertising Law wording rules, plus a render prompt (or `layout.json` in real-photo mode) quoting the locked copy verbatim.
@@ -5,11 +17,6 @@ Translates a frozen Ad Brief and Style Spec into exact words: a Copy Lock of sev
 ## When to reach for it
 
 Type /prod-ad-lexicon after the brief is `FROZEN` and the style spec is written.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

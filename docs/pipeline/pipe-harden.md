@@ -1,30 +1,17 @@
-## What it does
+# 存量项目整治 · /pipe-harden
 
-Takes an existing project through the full hardening loop: audit for issues, fix them with regression tests, run the whole suite, re-fix until green, then ship through branch -> PR -> CI -> review -> merge. Gated at every stage, resumable from `hardening/<run-id>/RUN.md`.
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/pipeline/pipe-harden/SKILL.md) · 手动调用
 
-## When to reach for it
+<details>
+<summary>关联技能（5）</summary>
 
-Type `/pipe-harden` when a project needs to be made shippable: after a security audit, before a release, or when inherited code needs to earn trust. It is the fix loop; for building new features use `pipe-ship`.
+- [eng-adversarial-audit](../../skills/engineering/eng-adversarial-audit/SKILL.md)
+- [eng-code-review](../../skills/engineering/eng-code-review/SKILL.md)
+- [eng-hardening-review](../../skills/engineering/eng-hardening-review/SKILL.md)
+- [eng-review-fix](../../skills/engineering/eng-review-fix/SKILL.md)
+- [eng-validate](../../skills/engineering/eng-validate/SKILL.md)
 
-## Common questions
+</details>
 
-**How is this different from pipe-ship?**
-`pipe-ship` builds a new feature (grill -> spec -> tickets -> implement -> review -> deepen -> deliver -> deploy). `pipe-harden` fixes an existing tree (audit -> fix -> test -> re-fix -> green -> branch -> PR -> CI -> review -> merge). They compose: harden first, then ship features on the clean tree.
-
-**What if tests never go green?**
-The re-fix loop is bounded at 3 rounds per failure. After that it stops and escalates to the user with evidence instead of churning.
-
-**Does the ship stage need my GitHub auth?**
-Push and merge each need explicit authorization per run. Push uses your git auth or the Git Data API; PR, CI checks, review, and merge go through the API.
-
-## It's working if
-
-- Every audit finding became a fix with a regression test or a documented deferral.
-- The suite is green and `test-log.md` proves it.
-- The merge commit SHA is recorded and local main matches remote.
-
-## Where it fits
-
-pipe-ship.md
-pipe-review-diff.md
-pipe-code-tdd.md
+<!-- usage -->
+先确认分支和范围，再修复并执行完整测试。必需检查失败、缺失或结果未知时停止交付。推送、创建 PR、合并和删除分支分别取得授权，核实目标提交和远端结果。

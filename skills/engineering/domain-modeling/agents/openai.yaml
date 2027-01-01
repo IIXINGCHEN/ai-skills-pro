@@ -1,3 +1,5 @@
 interface:
-  display_name: "Domain Modeling"
-  short_description: "Build and sharpen a domain model"
+  display_name: "领域术语"
+  short_description: "Ongoing implementation needs shared domain terminology and invariants"
+policy:
+  allow_implicit_invocation: true

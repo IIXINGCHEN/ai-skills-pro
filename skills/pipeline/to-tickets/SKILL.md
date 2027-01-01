@@ -1,17 +1,16 @@
 ---
 name: to-tickets
-description: "Break a plan, spec, or conversation into a set of tickets: tracer-bullet vertical slices, each declaring the tickets that block it."
+description: "Use when a standalone spec needs independently testable tickets. 规格拆单。"
+disable-model-invocation: true
 ---
-
-
 
 # To Tickets
 
 Break a plan, spec, or conversation into a set of **tickets**: tracer-bullet vertical slices, each declaring the tickets that **block** it.
 
-**与 `pipe-to-tickets` 的分工**：本 skill 独立使用，由用户直接调用，从当前对话拆分 tickets。`pipe-to-tickets` 是 `pipe-ship` 流水线 stage 3 的编排版本（带 RUN.md 记录、stage 门禁、tracker 选择）。走完整 pipe-ship 时用 `pipe-to-tickets`；单独拆一次 tickets 时用本 skill。
+Use the calling workflow’s artifact paths. In pipe-ship use specs/<slug>/spec.md and specs/<slug>/tickets/. Keep local artifacts as the authoritative record.
 
-The issue tracker and triage label vocabulary should have been provided to you. If not, ask the user to complete the equivalent manual initialization first (issue tracker or local `.scratch/` layout, triage labels), the `/setup-matt-pocock-skills` setup skill is third-party and not bundled here.
+Use the configured tracker only with explicit publication authorization. Otherwise work locally. Check existing issue IDs before retrying any remote operation.
 
 ## Process
 
@@ -60,9 +59,9 @@ Iterate until the user approves the breakdown.
 
 ### 5. Publish the tickets to the configured tracker
 
-Publish the approved tickets. **How** depends on the tracker configured during initialization; the tickets are the same either way, only the shape of the blocking edges changes:
+Save the approved tickets locally. **How** depends on the tracker configured during initialization; the tickets are the same either way, only the shape of the blocking edges changes:
 
-- **Local files** → write one file per ticket under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01` in dependency order (blockers first). Each file's "Blocked by" lists the numbers/titles it depends on. Use the per-ticket file template below: one ticket per file, never a single combined file.
+- **Local files** → write one file per ticket in the run directory or, for standalone use, under `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01` in dependency order (blockers first). Each file's "Blocked by" lists the numbers/titles it depends on. Use the per-ticket file template below: one ticket per file, never a single combined file.
 - **A real issue tracker (GitHub, Linear, …)** → publish one issue per ticket in dependency order (blockers first) so each ticket's blocking edges can reference real identifiers. Use the platform's native blocking / sub-issue relationship where it has one; otherwise set each ticket's "Blocked by" to the blocking issues. Apply the `ready-for-agent` triage label unless instructed otherwise; the tickets are agent-grabbable by construction.
 
 Work the **frontier**: any ticket whose blockers are all done. For a purely linear chain that means top to bottom.
@@ -88,7 +87,7 @@ Do NOT close or modify any parent issue.
 
 ## Parent
 
-A reference to the parent issue on the tracker (if the source was an existing issue, otherwise omit this section).
+Include the parent title and verified tracker reference when a parent issue exists. Otherwise omit this section.
 
 ## What to build
 

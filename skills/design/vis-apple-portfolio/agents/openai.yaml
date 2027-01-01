@@ -1,3 +1,5 @@
 interface:
-  display_name: "Apple Portfolio Web Designer"
-  short_description: "Generate Apple-grade personal portfolio landing pages with dynamic island, bento grid, timeline, and dual themes."
+  display_name: "个人作品集"
+  short_description: "A personal brand site needs an Apple-inspired portfolio built from supplied content"
+policy:
+  allow_implicit_invocation: true

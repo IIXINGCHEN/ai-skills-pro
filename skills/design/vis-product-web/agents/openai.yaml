@@ -1,3 +1,5 @@
 interface:
-  display_name: "Product Web Experience"
-  short_description: "Requirements to production-grade web UI with design system, motion, and self-review"
+  display_name: "响应式产品站"
+  short_description: "A complete multi-section product website needs responsive implementation"
+policy:
+  allow_implicit_invocation: true

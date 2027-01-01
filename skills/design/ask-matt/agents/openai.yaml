@@ -1,5 +1,5 @@
 interface:
-  display_name: "Ask Matt"
-  short_description: "Find the right skill or workflow"
+  display_name: "任务路径选择"
+  short_description: "The user requests a map of planning and learning workflows"
 policy:
   allow_implicit_invocation: false

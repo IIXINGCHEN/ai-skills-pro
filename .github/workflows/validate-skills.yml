@@ -19,7 +19,10 @@ concurrency:
 jobs:
   validate:
     name: Run Skill Validation Gate
-    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     permissions:
       contents: read
     steps:
@@ -31,12 +34,8 @@ jobs:
         with:
           node-version: 22
 
-      - name: Install dependencies (if any)
-        run: |
-          if [ -f package-lock.json ]; then npm ci; else echo "No lockfile, skipping install"; fi
-
-      - name: Run validation suite
-        run: npm run validate
+      - name: Validate skills and run regression tests
+        run: npm run check
 
       - name: Smoke-test distillation export
         run: npm run export:distillation

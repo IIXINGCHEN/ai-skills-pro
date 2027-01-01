@@ -80,25 +80,36 @@ $line"; fi
   unset val line
 }
 
-# 幂等写入 .env: 同名 KEY 先删旧行再追加, 不产生重复
-write_env() {  # $1=文件 $2=KEY $3=值
-  local file="$1" key="$2" value="$3"
-  case "$key" in
-    ''|*[!A-Z0-9_]*)
-      warn "非法 KEY '$key': 只允许 [A-Z0-9_], 已拒绝写入"
-      return 1 ;;
-  esac
-  [ -f "$file" ] || touch "$file"
-  # KEY 已校验为 [A-Z0-9_](无正则元字符), "^KEY=" 精确匹配行首
-  grep -v "^${key}=" "$file" > "$file.tmp" || true
-  printf '%s=%s\n' "$key" "$value" >> "$file.tmp"
-  mv "$file.tmp" "$file"
+# Restrict local writes to untracked, ignored files with simple one-line assignments.
+write_env() (
+  local file="$1" key="$2" value="$3" tmp
+  [[ "$key" =~ ^[A-Z_][A-Z0-9_]*$ ]] || return 1
+  [[ "$value" =~ ^[a-zA-Z0-9_./+=:@%-]+$ ]] || {
+    warn 'Use the CI input or an approved file store for multiline or special values'
+    return 1
+  }
+  [[ ! -L "$file" && ( ! -e "$file" || -f "$file" ) ]] || return 1
+  git check-ignore -q -- "$file" || { warn 'Expected an ignored and untracked file'; return 1; }
+  umask 077
+  mkdir "$file.lock" || return 1
+  trap 'rmdir "$file.lock"' EXIT
+  tmp=$(mktemp "$file.lock/env.XXXXXXXX") || return 1
+  trap 'rm -f "$tmp"; rmdir "$file.lock"' EXIT
+  if [[ -f "$file" ]]; then
+    awk -v key="$key" '
+      /^[[:space:]]*(#|$)/ {print; next}
+      !/^[A-Za-z_][A-Za-z_0-9]*=[A-Za-z0-9_./+=:@%-]*$/ {exit 1}
+      index($0, key "=") != 1 {print}
+    ' "$file" > "$tmp" || { warn 'Unsupported existing .env format'; return 1; }
+  fi
+  printf '%s=%s\n' "$key" "$value" >> "$tmp" || return 1
+  mv "$tmp" "$file" || return 1
   step "已写入 $file: $key"
-}
+)
 
 # 写 GitHub Actions secret: 值走 stdin, 不进进程参数
 set_secret() {  # $1=secret名 $2=值
-  printf '%s' "$2" | gh secret set "$1" --body -
+  printf '%s' "$2" | gh secret set "$1" || return 1
   step "已设置 CI secret: $1"
 }
 
@@ -149,4 +160,6 @@ main() {
   step "密钥值未出现在任何输出中"
 }
 
-main "$@"
+if [[ "$0" == "${BASH_SOURCE[0]}" ]]; then
+  main "$@"
+fi

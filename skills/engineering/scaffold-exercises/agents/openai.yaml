@@ -1,3 +1,5 @@
 interface:
-  display_name: "Scaffold Exercises"
-  short_description: "Scaffold lint-ready course exercises"
+  display_name: "课程练习脚手架"
+  short_description: "A course using ai-hero-cli needs a new exercise directory"
+policy:
+  allow_implicit_invocation: true

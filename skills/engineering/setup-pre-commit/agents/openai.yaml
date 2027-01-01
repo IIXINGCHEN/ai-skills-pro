@@ -1,3 +1,5 @@
 interface:
-  display_name: "Setup Pre-Commit"
-  short_description: "Add pre-commit quality checks"
+  display_name: "提交前检查"
+  short_description: "The project needs a Husky and lint-staged pre-commit workflow"
+policy:
+  allow_implicit_invocation: false

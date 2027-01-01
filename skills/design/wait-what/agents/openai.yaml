@@ -1,5 +1,5 @@
 interface:
-  display_name: "Wait What"
-  short_description: "Re-pitch that: simpler, with the context I'm missing"
+  display_name: "换个方式解释"
+  short_description: "The user asks for a clearer explanation of a previous answer"
 policy:
   allow_implicit_invocation: false

@@ -1,3 +1,5 @@
 interface:
-  display_name: "Engineering Code Review"
-  short_description: "Review diffs and spec conformance across codebase"
+  display_name: "通用代码审查"
+  short_description: "A working tree, staged diff, commit range or repository needs standards and specification review"
+policy:
+  allow_implicit_invocation: true

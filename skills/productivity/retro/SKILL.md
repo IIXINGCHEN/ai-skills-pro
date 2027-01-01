@@ -1,17 +1,16 @@
 ---
 name: retro
-description: "The user has asked for a retrospective. You are suggesting improvements to the coding agent's environment to improve future runs."
+description: "Use when a finished work session needs a retrospective on recurring friction. 会话复盘。"
+disable-model-invocation: true
 ---
-
-
 
 The user has asked for a **retrospective**. You are suggesting improvements to the coding agent's **environment** to improve future runs.
 
 ## Steps
 
-1. Call the Skill tool with `writing-for-agents` for the writing style guide.
+1. Call the Skill tool with `writing-for-agents` for the style guide to steering files.
 
-2. Read the primary sources for the session the user specifies. This may mean searching through session logs on this machine. If the user doesn't specify a session, default to the current one.
+2. Use the current conversation or explicitly supplied session material. Propose improvements in the response. Editing rules or persistent memory requires separate authorization.
 
 3. Look for candidates for improvement in these categories.
 

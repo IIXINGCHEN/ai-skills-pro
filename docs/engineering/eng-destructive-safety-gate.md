@@ -1,3 +1,8 @@
+# 高影响操作确认 · /eng-destructive-safety-gate
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-destructive-safety-gate/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Intercepts destructive operations (deletion, history rewrite, data drops, infrastructure teardown) with a mandatory two-confirmation procedure: an operation card with scope and reversibility analysis, automatic recovery-artifact creation, and a final execute confirmation that voids on state drift.
@@ -5,11 +10,6 @@ Intercepts destructive operations (deletion, history rewrite, data drops, infras
 ## When to reach for it
 
 The agent invokes it automatically before any classified destructive action. Users can also type /eng-destructive-safety-gate to audit whether a pending plan touches dangerous operations.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

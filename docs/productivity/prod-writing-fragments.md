@@ -1,3 +1,8 @@
+# 素材发掘 · /prod-writing-fragments
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prod-writing-fragments/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## 它做什么 / What it does
 
 写作 explore 阶段的中文访谈 skill：用 grilling 式追问把用户脑子里的东西挖成写作碎片（金句、论断、vignette、半成品想法、题眼词），追加进一个碎片文件。只挖不整理：不定大纲、不分章节、不写成文。

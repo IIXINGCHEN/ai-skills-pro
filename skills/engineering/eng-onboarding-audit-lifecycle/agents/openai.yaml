@@ -1,5 +1,5 @@
 interface:
-  display_name: "Onboarding Health Audit"
-  short_description: "One-shot read-only codebase health inspection"
+  display_name: "只读接手评估"
+  short_description: "A team needs a read-only assessment before taking over a repository"
 policy:
   allow_implicit_invocation: false

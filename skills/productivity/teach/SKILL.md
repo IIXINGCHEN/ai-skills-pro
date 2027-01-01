@@ -1,9 +1,10 @@
 ---
 name: teach
-description: "The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions."
+description: "Use when a learner requests a sequence of lessons, exercises and learning records. 分阶段教学。"
+disable-model-invocation: true
 ---
 
-
+Cite only URLs actually opened during the current session. Keep unavailable material marked as unverified.
 
 The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
 

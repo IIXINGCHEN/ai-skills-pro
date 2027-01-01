@@ -1,3 +1,5 @@
 interface:
-  display_name: "Frontend Design"
-  short_description: "Distinctive visual identity design with opinionated aesthetic choices"
+  display_name: "页面与组件"
+  short_description: "A standalone page or component needs a visual implementation within the current design system"
+policy:
+  allow_implicit_invocation: true

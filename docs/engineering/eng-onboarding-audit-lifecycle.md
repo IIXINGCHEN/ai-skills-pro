@@ -1,22 +1,17 @@
-## What it does
+# 只读接手评估 · /eng-onboarding-audit-lifecycle
 
-Performs a one-shot read-only codebase health inspection combining context priming, topology analysis, 3D multi-dimensional audit, optional adversarial security scan, and baseline validation into a single consolidated report.
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-onboarding-audit-lifecycle/SKILL.md) · 手动调用
 
-## When to reach for it
+<details>
+<summary>关联技能（5）</summary>
 
-Type /eng-onboarding-audit-lifecycle when taking over an unfamiliar repository or running periodic architecture health checks.
+- [eng-prime-context](../../skills/engineering/eng-prime-context/SKILL.md)
+- [eng-analyze-codebase](../../skills/engineering/eng-analyze-codebase/SKILL.md)
+- [eng-multidimensional-audit](../../skills/engineering/eng-multidimensional-audit/SKILL.md)
+- [eng-adversarial-audit](../../skills/engineering/eng-adversarial-audit/SKILL.md)
+- [eng-validate](../../skills/engineering/eng-validate/SKILL.md)
 
-## Common questions
+</details>
 
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
-
-## It's working if
-
-- The consolidated health report exists at .agents/audit-reports/.
-- Every finding references concrete file paths and line evidence.
-- Zero source modifications were made during the audit.
-
-## Where it fits
-
-Standalone read-only pipeline for onboarding and periodic audits.
+<!-- usage -->
+在对话中汇总工程入口、依赖、已有验证记录和风险。严格只读时仅使用现有证据。运行构建、测试或保存报告需满足对应的授权范围。

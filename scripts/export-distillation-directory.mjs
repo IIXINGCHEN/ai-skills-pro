@@ -46,11 +46,7 @@ const entry = {
   nameZh: 'AI Skills Pro 技能库',
   summary: pkg.description,
   summaryZh,
-  detailIntroZh:
-    `生产级模块化 AI Agent 技能库，共 ${skillCount} 个技能，覆盖工程、生产力、设计、流水线四大领域。` +
-    `包含 pipe-ship 端到端流水线（拷问、规格、任务、实现、审查、深化、交付、部署），每个阶段都有人工门禁。` +
-    `全部技能带可勾选验收标准与多 harness 接口元数据（Claude Code、OpenAI Codex、DeepSeek Harness、Cursor），` +
-    `自带校验器保证结构合规，可直接作为其他开发者蒸馏技能时的元数据参考与复用基础。`,
+  detailIntroZh: `共 ${skillCount} 个技能，支持按任务查阅、按依赖安装和调用权限检查。`,
   category: 'tool',
   author: 'IIXINGCHEN',
   github: 'https://github.com/IIXINGCHEN/ai-skills-pro',

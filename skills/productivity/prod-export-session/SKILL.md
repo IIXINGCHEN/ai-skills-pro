@@ -1,6 +1,6 @@
 ---
 name: prod-export-session
-description: Export the current agent session logs, execution history, tool calls, and created artifacts into a structured markdown backup.
+description: "Use when the user explicitly requests an archive of the current session. 会话导出。"
 disable-model-invocation: true
 ---
 

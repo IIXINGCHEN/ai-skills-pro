@@ -1,3 +1,5 @@
 interface:
-  display_name: "Spec-Driven Development"
-  short_description: "Freeze requirements and design contracts before coding"
+  display_name: "工程规格"
+  short_description: "A feature needs requirements, design and a verification checklist under specs/"
+policy:
+  allow_implicit_invocation: true

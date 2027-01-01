@@ -1,7 +1,8 @@
 ---
 name: vis-product-design
-description: Route product-design requests through focused modes with shared context. Use for ideas, screenshots, prototypes, live URLs, UI audits, or reviewable frontend concepts.
+description: "Use when a product decision needs user flows, layout alternatives or a testable prototype. 产品交互方案。"
 ---
+
 # Adaptive Product Design
 
 Turn early product ideas, live URLs, screenshots, design images, and existing prototypes into reviewable, responsive frontend experiences. One request enters, the correct focused mode handles it, and `PROJECT_CONTEXT` stays consistent across modes.

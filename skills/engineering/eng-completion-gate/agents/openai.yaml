@@ -1,3 +1,5 @@
 interface:
-  display_name: "Completion Gate"
-  short_description: "Three-state completion verdict backed by an evidence chain audit"
+  display_name: "交付验收"
+  short_description: "Completed work needs an evidence-based verdict against acceptance criteria"
+policy:
+  allow_implicit_invocation: true

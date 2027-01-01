@@ -1,3 +1,5 @@
 interface:
-  display_name: "Adaptive Product Design"
-  short_description: "Ideas, screenshots, and live URLs routed into reviewable frontend prototypes"
+  display_name: "产品交互方案"
+  short_description: "A product decision needs user flows, layout alternatives or a testable prototype"
+policy:
+  allow_implicit_invocation: true

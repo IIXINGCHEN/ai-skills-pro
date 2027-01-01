@@ -1,4 +1,5 @@
 interface:
-  display_name: "Git Workflow"
-  short_description: "Manage atomic conventional git commits and branch syncing"
-
+  display_name: "原子提交"
+  short_description: "The user explicitly authorizes creating commits from reviewed changes"
+policy:
+  allow_implicit_invocation: false

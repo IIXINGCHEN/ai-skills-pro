@@ -1,3 +1,5 @@
 interface:
-  display_name: "Briefing Loop"
-  short_description: "Align requirements, freeze Brief contracts, and run gap reviews"
+  display_name: "需求简报"
+  short_description: "The scope, audience or constraints of a deliverable are unclear"
+policy:
+  allow_implicit_invocation: true

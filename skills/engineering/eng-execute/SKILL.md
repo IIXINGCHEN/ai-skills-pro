@@ -1,6 +1,6 @@
 ---
 name: eng-execute
-description: "Carry out an approved plan: apply each coding task in dependency order and verify every step. Use when the plan already exists and coding should start; for producing the plan itself use eng-plan."
+description: "Use when an approved engineering plan is ready for bounded implementation. 按计划开发。"
 ---
 
 # Execute Plan
@@ -53,4 +53,4 @@ Save the summary to `specs/<feature>/execution-report.md`:
 - [ ] Each ticket's acceptance criteria walked as written and demoed against its user story.
 - [ ] Full project test suite and type checks passed with 0 errors.
 - [ ] Execution report saved to `specs/<feature>/execution-report.md`.
-- [ ] Execution record appended per `templates/execution-record.md` (executor, skill, version, permissions, steps, results, risk, report).
+- [ ] Record the following fields once alongside the run report (executor, skill, version, permissions, steps, results, risk, report).

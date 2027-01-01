@@ -1,3 +1,8 @@
+# 架构与流程评估 · /eng-multidimensional-audit
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-multidimensional-audit/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Executes deep, multi-dimensional code reviews and architectural repairs across three complementary mental models: spatial thinking (module topology and layer isolation), solid thinking (end-to-end data-flow lifecycle), and reverse thinking (failure-mode and threat deduction).
@@ -5,11 +10,6 @@ Executes deep, multi-dimensional code reviews and architectural repairs across t
 ## When to reach for it
 
 Type /eng-multidimensional-audit, or the agent reaches for it before major releases, architectural refactorings, or mission-critical quality gates.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

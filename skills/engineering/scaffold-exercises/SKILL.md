@@ -1,9 +1,7 @@
 ---
 name: scaffold-exercises
-description: "Create exercise directory structures that pass pnpm ai-hero-cli internal lint. Leaves the new files uncommitted in the working tree for the user to review."
+description: "Use when a course using ai-hero-cli needs a new exercise directory. 课程练习脚手架。"
 ---
-
-
 
 # Scaffold Exercises
 

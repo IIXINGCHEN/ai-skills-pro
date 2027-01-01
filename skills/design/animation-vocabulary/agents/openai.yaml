@@ -1,3 +1,5 @@
 interface:
-  display_name: "Animation Vocabulary"
-  short_description: "Turn vague motion descriptions into precise animation terms"
+  display_name: "动效术语"
+  short_description: "A motion reference needs precise terminology before design or implementation"
+policy:
+  allow_implicit_invocation: true

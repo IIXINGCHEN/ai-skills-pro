@@ -1,6 +1,6 @@
 ---
 name: ai-ui-enterprise-console
-description: "Enterprise Console architecture, UI and code delivery skill with project/greenfield modes, traceability, ADR/ARC and real verification boundaries."
+description: "Use when a dense enterprise console needs a permissions-aware information architecture and work surfaces. 企业管理后台。"
 ---
 
 # AI-UI Enterprise Console Auto-Architecture Skill

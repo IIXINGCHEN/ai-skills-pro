@@ -1,3 +1,5 @@
 interface:
-  display_name: "Reverse Engineer UI"
-  short_description: "Extract computed styles and CSS tokens from web mockups"
+  display_name: "参考界面分析"
+  short_description: "A supplied interface reference needs layout and component analysis"
+policy:
+  allow_implicit_invocation: true

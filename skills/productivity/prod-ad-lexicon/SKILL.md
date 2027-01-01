@@ -1,6 +1,6 @@
 ---
 name: prod-ad-lexicon
-description: "Translate a frozen Ad Brief and Style Spec into exact words: a Copy Lock of seven length-bounded poster fields that pass PRC Advertising Law wording rules, and a render prompt written in image-model vocabulary. Use when fuzzy wishes like 高级感, 点击欲, or 吸引人 must become precise visual or interaction terms, or when ad copy must be made compliant."
+description: "Use when an approved brief and visual style need final copy and placement. 海报文案。"
 ---
 
 # Ad Lexicon

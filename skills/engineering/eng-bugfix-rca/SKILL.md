@@ -1,6 +1,6 @@
 ---
 name: eng-bugfix-rca
-description: Investigate software bugs or GitHub issues and produce a structured Root Cause Analysis (RCA) document. Use when diagnosing defects, analyzing bug reports, and designing targeted bug fixes.
+description: "Use when a reproducible bug or issue needs a documented cause before repair. 根因报告。"
 ---
 
 # Bugfix: Root Cause Analysis (RCA)

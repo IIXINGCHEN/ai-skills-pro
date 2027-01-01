@@ -1,5 +1,5 @@
 interface:
-  display_name: "Wizard"
-  short_description: "Generate an interactive bash wizard for manual-only procedures: third-party provisioning, CI secrets, one-off migrations"
+  display_name: "操作与配置向导"
+  short_description: "A manual procedure, setup or migration needs a human-run Bash walkthrough"
 policy:
   allow_implicit_invocation: false

@@ -1,6 +1,6 @@
 ---
 name: vis-product-web
-description: Design and build a complete responsive web experience from requirements. Use for production-oriented pages, dashboards, admin consoles, or product UIs.
+description: "Use when a complete multi-section product website needs responsive implementation. 响应式产品站。"
 ---
 
 # Product Web Experience Designer & Builder

@@ -1,19 +1,18 @@
+# 提交前检查 · /setup-pre-commit
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/setup-pre-commit/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## What it does
 
 Installs Husky plus lint-staged plus Prettier and wires up the pre-commit hook, detecting the package manager from the lockfile first (npm, pnpm, yarn or bun).
 
 ## When to reach for it
 
-Type /setup-pre-commit, or the agent reaches for it when a repo needs commit-time formatting, typechecking or tests.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It follows the Agent Skills standard used across compatible harnesses.
+Type /setup-pre-commit when a repo needs commit-time formatting, typechecking or tests.
 
 ## It's working if
 
-- The skill executes with clear step-by-step progress and verifiable completion gates.
 - It stages the changes and asks the user to confirm before committing anything.
 
 ## Where it fits

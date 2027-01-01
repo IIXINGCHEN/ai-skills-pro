@@ -1,6 +1,5 @@
 interface:
-  display_name: "Docker Compose Update"
-  short_description: "Zero-downtime container image updates and recreation"
-
+  display_name: "容器更新"
+  short_description: "A Compose rollout needs replica health checks and recovery evidence"
 policy:
   allow_implicit_invocation: false

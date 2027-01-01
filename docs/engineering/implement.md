@@ -1,21 +1,14 @@
-## What it does
+# 单项实现 · /implement
 
-Implements the work described by the user in the spec or tickets, following them as the source of truth.
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/implement/SKILL.md) · 手动调用
 
-## When to reach for it
+<details>
+<summary>关联技能（2）</summary>
 
-Type /implement, or the agent reaches for it when a frozen spec or ticket set exists and it is time to write code.
+- [tdd](../../skills/engineering/tdd/SKILL.md)
+- [eng-code-review](../../skills/engineering/eng-code-review/SKILL.md)
 
-## Common questions
+</details>
 
-**Does this skill work across multiple AI agent tools?**
-Yes. It follows the Agent Skills standard used across compatible harnesses.
-
-## It's working if
-
-- The skill executes with clear step-by-step progress and verifiable completion gates.
-- It implements what the spec says, in ticket order, without redesigning mid-flight.
-
-## Where it fits
-
-Turning an approved spec or ticket batch into working code.
+<!-- usage -->
+处理一个已就绪的工单，确认范围后实施并验证，记录涉及文件、检查结果和剩余风险。默认保留本地改动。

@@ -1,3 +1,5 @@
 interface:
-  display_name: "Bugfix Implementation"
-  short_description: "Apply surgical bug fixes based on verified RCA"
+  display_name: "定向修复"
+  short_description: "A confirmed root cause needs a focused patch and regression test"
+policy:
+  allow_implicit_invocation: true

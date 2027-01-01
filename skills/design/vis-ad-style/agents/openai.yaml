@@ -1,3 +1,5 @@
 interface:
-  display_name: "Ad Style"
-  short_description: "Route an ad brief to one look: palette tokens, zone map, value-leap scene"
+  display_name: "广告视觉方向"
+  short_description: "An approved advertising brief needs one visual direction and composition"
+policy:
+  allow_implicit_invocation: true

@@ -4,7 +4,7 @@ S6 用"快速扫描"节；S8 全量跑一遍。`<项目根>` 换成实际路径�
 
 ## 缺陷分级（P0/P1/P2）
 
-code-review skill 不定义分级，本流水线定义如下，S6/S8 的门禁以此为准：
+eng-code-review skill 不定义分级，本流水线定义如下，S6/S8 的门禁以此为准：
 
 - **P0（阻塞发布）**：安全问题（密钥泄漏、注入、越权、敏感信息落日志）；数据丢失 / 数据损坏风险；核心功能不可用；虚构代码 / 模拟代码 / 硬编码密钥与路径；fail-open（非法配置下降级裸奔）。
 - **P1（严重，限期修复）**：核心功能有缺陷但可绕行；性能明显不达标；重要文档缺失或与实现不一致；跨平台问题（某平台不可用）。
@@ -42,7 +42,7 @@ grep -rn --exclude-dir=node_modules --exclude-dir=.git \
   --include='*.go' --include='*.ts' --include='*.py' \
   -E '"/tmp|'"'"'/tmp' <项目根>/
 
-# 字符串拼接路径分隔符（抽查；细查靠 code-review）
+# 字符串拼接路径分隔符（抽查；细查靠 eng-code-review）
 grep -rn --exclude-dir=node_modules --exclude-dir=.git \
   --include='*.go' -E '\+ "/" \+|\+ "\\\\" \+' <项目根>/
 ```

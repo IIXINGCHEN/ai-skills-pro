@@ -1,3 +1,5 @@
 interface:
-  display_name: "Code Review Remediation"
-  short_description: "Systematically fix review findings and verify regressions"
+  display_name: "审查项修复"
+  short_description: "A list of confirmed review findings is ready for remediation"
+policy:
+  allow_implicit_invocation: true

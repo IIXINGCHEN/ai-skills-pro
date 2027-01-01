@@ -1,3 +1,8 @@
+# 操作与配置向导 · /eng-wizard
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-wizard/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## 它做什么
 
 为"只有人能动手"的流程生成交互式 bash 向导：配第三方服务、填 CI secrets、一次性迁移或割接。agent 只界定流程、编写 stage 定义；人运行脚本一步步走完。向导默认一次性，跑完即删。

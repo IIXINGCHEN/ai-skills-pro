@@ -1,3 +1,5 @@
 interface:
-  display_name: "Execution Report"
-  short_description: "Generate post-implementation metrics and divergence report"
+  display_name: "实施报告"
+  short_description: "A completed implementation needs a record of plan deviations and verification evidence"
+policy:
+  allow_implicit_invocation: true

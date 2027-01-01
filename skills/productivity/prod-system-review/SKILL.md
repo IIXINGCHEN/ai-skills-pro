@@ -1,8 +1,9 @@
 ---
 name: prod-system-review
-description: Review the development workflow after delivery and identify process improvements.
+description: "Use when the user wants to revise the development process after delivery. 流程改进。"
 disable-model-invocation: true
 ---
+
 # System Review
 
 Analyze the development process itself rather than the application code, identifying friction, planning flaws, and opportunities for workflow optimization.

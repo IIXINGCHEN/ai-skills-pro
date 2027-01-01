@@ -1,3 +1,5 @@
 interface:
-  display_name: "Prompt Enhancer"
-  short_description: "One-shot instruction-to-enhanced-prompt transformation"
+  display_name: "提示词改写"
+  short_description: "A rough instruction needs a clear and executable prompt"
+policy:
+  allow_implicit_invocation: true

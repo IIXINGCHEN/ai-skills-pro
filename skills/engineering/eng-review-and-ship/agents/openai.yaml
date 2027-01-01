@@ -1,5 +1,5 @@
 interface:
-  display_name: "Review and Ship"
-  short_description: "Review, fix, verify, commit, and authorized-push to the matching repository"
+  display_name: "审查后交付"
+  short_description: "Existing changes need review, repair and an explicitly authorized delivery"
 policy:
   allow_implicit_invocation: false

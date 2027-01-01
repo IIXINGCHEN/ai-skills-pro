@@ -1,21 +1,6 @@
-## What it does
+# Pi 配置 · /pi-setup
 
-Guides the user through configuring Pi Agent from zero: DeepSeek (built-in), Ant-Ling Ring-2.6-1T (single-model custom provider) and ZenMux (multi-model aggregator), with auth, models and a curated extension set. Secrets stay in the user's own files, never in plaintext config.
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/pi-setup/SKILL.md) · 手动调用
 
-## When to reach for it
-
-Type /pi-setup, or the agent reaches for it when the user asks to install or configure the Pi coding agent.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It follows the Agent Skills standard used across compatible harnesses.
-
-## It's working if
-
-- The skill executes with clear step-by-step progress and verifiable completion gates.
-- Every step probes the current state first and never blindly overwrites existing configuration.
-
-## Where it fits
-
-Setting up or reconfiguring a Pi Agent coding environment.
+<!-- usage -->
+按当前 Pi 版本、已有配置和用户选择的供应商完成设置。验收以新会话实际加载的模型和扩展为准。连接测试需单独授权。

@@ -1,5 +1,5 @@
 interface:
-  display_name: "Harden"
-  short_description: "Audit, fix, test until green, then ship via branch-PR-CI-review-merge"
+  display_name: "存量项目整治"
+  short_description: "An existing project needs scoped repairs, branch checks and an approved merge"
 policy:
   allow_implicit_invocation: false

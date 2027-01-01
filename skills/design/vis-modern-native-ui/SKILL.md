@@ -1,6 +1,6 @@
 ---
 name: vis-modern-native-ui
-description: "Two-phase 2026 frontend UI architect: ASCII wireframe confirmation followed by zero-dependency native HTML/CSS/JS delivery. Load when building modern native web UIs or prototype-first pages."
+description: "Use when a native-style application needs wireframes and platform-specific UI architecture. 原生应用布局。"
 ---
 
 # Modern Native UI Architect (2026 Standards)

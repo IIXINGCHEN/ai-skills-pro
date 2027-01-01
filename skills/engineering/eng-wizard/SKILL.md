@@ -1,12 +1,14 @@
 ---
 name: eng-wizard
-description: "Generate a guided bash walkthrough for procedures only a human can perform: provisioning third-party services, entering CI secrets, one-off migrations. The agent defines the stages; the human runs the script."
+description: "Use when a manual procedure, setup or migration needs a human-run Bash walkthrough. 操作与配置向导。"
 disable-model-invocation: true
 ---
 
 # Wizard
 
 `/eng-wizard` 为"只有人能动手"的流程生成交互式 bash 向导：配第三方服务、填 CI secrets、一次性迁移或割接。agent 只负责界定流程和编写 stage 定义，人运行脚本一步步走完。向导默认是一次性的，跑完即删；只有用户明确要留作可重复的装配路径，才提交进仓库。
+
+Local file writes support ignored, untracked .env files with simple unquoted single-line assignments. Route multiline values directly through the approved CI input or a file store. Preserve existing complex files for manual review.
 
 ## 密钥铁律
 

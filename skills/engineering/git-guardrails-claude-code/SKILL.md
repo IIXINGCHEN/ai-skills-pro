@@ -1,9 +1,8 @@
 ---
 name: git-guardrails-claude-code
-description: "Sets up a PreToolUse hook that intercepts and blocks dangerous git commands before Claude executes them."
+description: "Use when the user requests an opt-in Claude Code guardrail for risky Git actions. Git 操作提醒。"
+disable-model-invocation: true
 ---
-
-
 
 # Setup Git Guardrails
 

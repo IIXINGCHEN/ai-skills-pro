@@ -1,3 +1,5 @@
 interface:
-  display_name: "Adversarial Code Audit"
-  short_description: "First-principles adversarial security and architecture audit"
+  display_name: "设计假设复核"
+  short_description: "A design review needs independent scrutiny of documented trust assumptions"
+policy:
+  allow_implicit_invocation: true

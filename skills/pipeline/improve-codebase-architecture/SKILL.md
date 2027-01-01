@@ -1,9 +1,10 @@
 ---
 name: improve-codebase-architecture
-description: "Surface architectural friction and propose deepening opportunities: refactors that turn shallow modules into deep ones. The aim is testability and AI-navigability."
+description: "Use when the user wants an architecture report with ranked improvement candidates. 架构改进建议。"
+disable-model-invocation: true
 ---
 
-
+Use project vocabulary from GLOSSARY.md for domain names and codebase-design for architectural terms. Give any independent reviewer a fresh context with the actual scope.
 
 # Improve Codebase Architecture
 
@@ -25,7 +26,7 @@ This command is _informed_ by the project's domain model and built on a shared d
 
 Read the project's domain glossary (`GLOSSARY.md`) and any ADRs in the area you're touching first.
 
-Then spawn a sub-agent to walk the codebase. Don't follow rigid heuristics; explore organically and note where you experience friction:
+Inspect the codebase directly. Delegate an independent read-only pass only when supported. Don't follow rigid heuristics; explore organically and note where you experience friction:
 
 - Where does understanding one concept require bouncing between many small modules?
 - Where are modules **shallow**, with an interface nearly as complex as the implementation?

@@ -1,9 +1,8 @@
 ---
 name: setup-pre-commit
-description: "Install Husky + lint-staged + Prettier and configure the pre-commit hook; detects the package manager from the lockfile first (npm/pnpm/yarn/bun, defaults to npm if unclear)."
+description: "Use when the project needs a Husky and lint-staged pre-commit workflow. 提交前检查。"
+disable-model-invocation: true
 ---
-
-
 
 # Setup Pre-Commit Hooks
 

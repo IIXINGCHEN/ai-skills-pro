@@ -1,6 +1,6 @@
 ---
 name: eng-review-fix
-description: Turn review or audit findings into verified fixes through a seven-dimension pass (code scan, architecture, security, performance, reliability, remediation plan, validation); every fix lands with a regression test and suite-green proof. Use for hardening a change before delivery.
+description: "Use when a list of confirmed review findings is ready for remediation. 审查项修复。"
 ---
 
 # Enterprise Engineering Review & Fix
@@ -49,7 +49,7 @@ Merge all findings into one risk-ranked plan at `specs/<feature>/reports/remedia
 1. Apply fixes in plan order; each fix lands with its regression test.
 2. **Call the Skill tool with "eng-validate"** after each batch; failures loop back to the fix that caused them (cap: 3 repair rounds, then halt with evidence).
 3. Produce `specs/<feature>/reports/validation-report.md`: findings matrix vs final states (Resolved, Deferred, Not Reproducible), fixes applied, validation runs, remaining hand-offs.
-4. Append the execution record per `templates/execution-record.md` (executor, skill, version, permissions, steps, results, risk, report) next to the validation report.
+4. Record the execution details (executor, skill, version, permissions, steps, results, risk, report) next to the validation report.
 
 ---
 

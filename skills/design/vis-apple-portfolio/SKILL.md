@@ -1,6 +1,6 @@
 ---
 name: vis-apple-portfolio
-description: "Generate Apple-grade personal brand and portfolio web landing pages with an integrated dynamic island capsule, bento grid, scroll-driven career timeline, 3D card tilt, infinite marquee, and light/dark theme toggle. Use when creating modern, aesthetic personal websites, developer portfolios, or executive landing pages where user content can be seamlessly swapped into a pre-engineered design architecture."
+description: "Use when a personal brand site needs an Apple-inspired portfolio built from supplied content. 个人作品集。"
 ---
 
 # Apple-Grade Personal Portfolio & Landing Page Generator

@@ -1,3 +1,5 @@
 interface:
-  display_name: "Ad Brief"
-  short_description: "Freeze what an ad sells: offer, pain, reward, action, provable claims"
+  display_name: "广告卖点"
+  short_description: "A campaign needs a confirmed audience, offer and core message"
+policy:
+  allow_implicit_invocation: true

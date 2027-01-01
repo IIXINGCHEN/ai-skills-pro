@@ -1,5 +1,5 @@
 interface:
-  display_name: "Project Init"
-  short_description: "Inspect repo tech stack and generate setup/run guide"
+  display_name: "项目环境初始化"
+  short_description: "A repository needs its local development tools and workflow configured"
 policy:
   allow_implicit_invocation: false

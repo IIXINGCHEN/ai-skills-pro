@@ -1,3 +1,5 @@
 interface:
-  display_name: "Improve Animations"
-  short_description: "Audit-then-plan workflow to improve a codebase's motion"
+  display_name: "动效评审与改进"
+  short_description: "An existing interface needs a motion review, opportunities, audit, removal, interruption or performance fixes"
+policy:
+  allow_implicit_invocation: true

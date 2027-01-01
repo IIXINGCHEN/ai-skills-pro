@@ -1,15 +1,14 @@
 ---
 name: to-spec
-description: "This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know."
+description: "Use when a discussion needs a specification for local review or an approved tracker. 讨论转规格。"
+disable-model-invocation: true
 ---
-
-
 
 This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know. The single exception: confirming the test seams with the user in step 2 below, that seam confirmation is the one allowed user check; do not expand it into a general interview.
 
-**与 `pipe-to-spec` 的分工**：本 skill 独立使用，由用户直接调用，从当前对话合成规格。`pipe-to-spec` 是 `pipe-ship` 流水线 stage 2 的编排版本（带 RUN.md 记录、stage 门禁、tracker 选择）。走完整 pipe-ship 时用 `pipe-to-spec`；单独做一次规格时用本 skill。
+Use the calling workflow’s artifact paths. In pipe-ship use specs/<slug>/spec.md and specs/<slug>/tickets/. Keep local artifacts as the authoritative record.
 
-The issue tracker and triage label vocabulary should have been provided to you. If not, ask the user to complete the equivalent manual initialization first (issue tracker or local `.scratch/` layout, triage labels), the `/setup-matt-pocock-skills` setup skill is third-party and not bundled here.
+Use the configured tracker only with explicit publication authorization. Otherwise work locally. Check existing issue IDs before retrying any remote operation.
 
 ## Process
 
@@ -19,7 +18,7 @@ The issue tracker and triage label vocabulary should have been provided to you. 
 
 Check with the user that these seams match their expectations. This seam confirmation is the one allowed user check in this skill, do not turn it into a broader interview.
 
-3. Write the spec using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
+3. Write the specification using the template below. Return the local artifact and publish only when explicitly requested.
 
 <spec-template>
 

@@ -1,5 +1,5 @@
 interface:
-  display_name: "Progressive Refactoring"
-  short_description: "Behavior-preserving strangler refactoring autopilot"
+  display_name: "渐进重构"
+  short_description: "A broad refactor must preserve behavior across independently verified phases"
 policy:
   allow_implicit_invocation: false

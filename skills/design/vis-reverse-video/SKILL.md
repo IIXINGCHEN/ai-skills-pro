@@ -1,6 +1,6 @@
 ---
 name: vis-reverse-video
-description: "Reverse engineer a video (URL or file) into its generation method, shot-by-shot breakdown, visual style profile, and reusable dual-version prompts. Use when the user asks how a video was made, wants its prompts extracted, or wants to recreate its style."
+description: "Use when a supplied video needs shot timing, framing and visual technique analysis. 视频镜头分析。"
 ---
 
 # Video Reverse Engineering
