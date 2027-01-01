@@ -1,3 +1,5 @@
 interface:
-  display_name: "Change Scope Funnel"
-  short_description: "Pre-edit change surface narrowing with whitelist contract"
+  display_name: "改动范围"
+  short_description: "A proposed change needs explicit file boundaries and exclusions"
+policy:
+  allow_implicit_invocation: true

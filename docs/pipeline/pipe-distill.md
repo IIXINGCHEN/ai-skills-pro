@@ -1,3 +1,8 @@
+# 方法提炼 · /pipe-distill
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/pipeline/pipe-distill/SKILL.md) · 手动调用
+
+<!-- usage -->
 # pipe-distill
 
 Distill how someone thinks into a runnable skill.

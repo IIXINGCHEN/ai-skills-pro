@@ -1,6 +1,6 @@
 ---
 name: prod-writing-fragments
-description: "Writing explore phase (Chinese-first): relentless grilling interviews that mine raw writing fragments (sharp lines, claims, vignettes, half-thoughts); append-only, never structures or drafts. Use when the user wants to explore what to write, e.g. '帮我挖写作素材', 'brainstorm writing fragments'."
+description: "Use when a writer needs exploratory fragments before settling on a structure. 素材发掘。"
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,5 @@
 interface:
-  display_name: "Git Pull Request"
-  short_description: "Create GitHub PRs with evidence-backed summaries"
-
+  display_name: "PR 准备与提交"
+  short_description: "The user needs a branch readiness report or explicitly requests opening a PR"
 policy:
   allow_implicit_invocation: false

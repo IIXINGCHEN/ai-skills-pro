@@ -1,6 +1,6 @@
 ---
 name: eng-change-scope-funnel
-description: Narrow the true change surface before editing through keyword search and blast-radius analysis. Load when planning risky changes or scoping modified files.
+description: "Use when a proposed change needs explicit file boundaries and exclusions. 改动范围。"
 ---
 
 # Change Scope Funnel

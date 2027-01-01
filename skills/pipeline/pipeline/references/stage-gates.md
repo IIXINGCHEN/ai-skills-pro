@@ -5,13 +5,13 @@
 ## S0 问题提出
 
 - 进入：用户提出一个需求 / 问题。
-- 执行：按 `skill-routing.md`：ask_matt 分流 → research 查背景；每个 repo 首次跑流水线时先走 setup-matt-pocock-skills 做一次性初始化（issue tracker 选本地文件）。
+- 执行：按 `skill-routing.md`：ask-matt 分流 → research 查背景；首次运行时读取项目任务跟踪约定，缺省采用 `.scratch/<slug>/issues/` 本地 Markdown 文件。
 - 退出：写出一句话问题陈述 ＋ 可验证的成功标准。写不出 → 回去问用户。
 
 ## S1 需求锐化
 
 - 进入：S0 退出。
-- 执行：grill-with-docs 多轮追问（skill 路由见 `skill-routing.md`）。
+- 执行：grilling + domain-modeling 多轮追问（skill 路由见 `skill-routing.md`）。
 - 退出：GLOSSARY.md ＋ ADR 落盘 ＋ **PRD.md**（从 `assets/prd-template.md` 复制：功能清单＋验收标准＋不做）；frontier 为空；用户确认 shared understanding。
  - PRD 回答"做什么、为什么、什么算好"；S2 的 SPEC 回答"怎么做"。
 
@@ -30,7 +30,7 @@
 ## S4 原型
 
 - 进入：S3 退出。（纯后端 / 纯逻辑类问题可声明跳过原型工作，但跳过本身需用户确认，并记录原因；对应 pipeline/SKILL.md 规则 1"不许跳过 S4 的用户确认"。）
-- 执行：按 `skill-routing.md` 的 S4 UI 设计子流水线（prototype → frontend-design → vis-product-design → web-design-guidelines → apple-design → review-animations / web-design-guidelines）。
+- 执行：按 `skill-routing.md` 的 S4 UI 设计子流水线（prototype → frontend-design → vis-product-design → web-design-guidelines → apple-design → improve-animations / web-design-guidelines）。
 - 退出：**用户亲口确认方向**。确认前不许动实现代码。
 
 ## S5 实现
@@ -44,14 +44,14 @@
 ## S6 审计
 
 - 进入：S5 退出。
-- 执行：code-review（标准＋规格双轴）＋ `audit-checks.md` 快速扫描；UI 项目加 web-design-guidelines / review-animations。
+- 执行：eng-code-review（标准＋规格双轴）＋ `audit-checks.md` 快速扫描；UI 项目加 web-design-guidelines / improve-animations。
 - 退出：P0/P1 = 0。有 → 回 S5，并记录回环原因。
 - 更新 `STATUS.md`：回环次数、阻塞事项。
 
 ## S7 测试
 
 - 进入：S6 退出。
-- 执行：回归脚本（单元＋集成＋e2e）；失败先走 diagnosing_bugs 诊断再回 S5。
+- 执行：回归脚本（单元＋集成＋e2e）；失败先走 diagnosing-bugs 诊断再回 S5。
 - 退出：全绿。有失败 → 回 S5，并记录回环原因。
 - 更新 `STATUS.md`："全面测试"四套件结果＋时间＋结论。
 
@@ -67,15 +67,15 @@ S6 零 P0/P1 **且** S7 全绿 → 进 S8。同一问题第 3 次回环仍未解
 ## S8 全局审计
 
 - 进入：内循环出口。
-- 执行：code_review 全量 ＋ `audit-checks.md` 全量 ＋ `production-bar.md` 逐条过；可选 improve-codebase-architecture 做架构可视化审计。
+- 执行：eng-code-review 全量 ＋ `audit-checks.md` 全量 ＋ `production-bar.md` 逐条过；可选 improve-codebase-architecture 做架构可视化审计。
 - 退出：零 P0/P1。有 → 打回 S5，并记录原因。
 - 更新 `STATUS.md`："安全"四项结果＋时间＋结论；"发布就绪"S8 勾选。
 
 ## S9 全局测试
 
 - 进入：S8 退出。
-- 执行：全量回归（单元＋集成＋e2e＋冒烟），干净环境重跑；失败走 diagnosing_bugs。
- - 干净环境 ＝ 全新检出或全新临时数据目录（参考 quiz 项目"全新临时 DATA_DIR"做法），不复用旧构建产物与旧数据库，依赖重新安装。
+- 执行：全量回归（单元＋集成＋e2e＋冒烟），干净环境重跑；失败走 diagnosing-bugs。
+ - 干净环境 ＝ 全新检出或全新临时数据目录，不复用旧构建产物与旧数据库，依赖重新安装。
 - 退出：全绿。有失败 → 打回 S5。
 - 更新 `STATUS.md`："全面测试"四套件结果＋时间；"发布就绪"S9 勾选。
 
@@ -91,7 +91,5 @@ S6 零 P0/P1 **且** S7 全绿 → 进 S8。同一问题第 3 次回环仍未解
 
 - 进入：S10 退出。
 - 执行：retro；超长任务加 handoff。
-- 退出：三层沉淀，缺一不可, 1. **本项目**：`PROJECT.md` 更新（未验证项勾选/新增、风险更新、环境教训追加、待办更新）；
- 2. **跨项目**：通用 lessons 写入 `AGENTS.md` / `MEMORY.md`；
- 3. **pipeline 自身**：skill 要改的也改掉（记一条原因）。
+- 退出：在项目内记录未验证项、风险、经验和待办。跨项目建议仅在报告中列出。
 - `PIPELINE_RUN.md` 归档保留（重命名为 `PIPELINE_RUN-<版本>.md` 或移入 `docs/runs/`）。

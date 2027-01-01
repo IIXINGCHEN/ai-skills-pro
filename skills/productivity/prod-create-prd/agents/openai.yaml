@@ -1,3 +1,5 @@
 interface:
-  display_name: "Create PRD"
-  short_description: "Transform requirements and stories into structured PRD"
+  display_name: "产品需求文档"
+  short_description: "A product brief needs user stories, priorities and acceptance criteria"
+policy:
+  allow_implicit_invocation: true

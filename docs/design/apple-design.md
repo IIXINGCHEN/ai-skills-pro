@@ -1,3 +1,8 @@
+# Apple 平台规范 · /apple-design
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/apple-design/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Apple's approach to interface design translated for the web: gesture-driven UI, spring animations, momentum and interruptible transitions, translucent materials, optical typography, and reduced-motion, distilled from WWDC design talks.
@@ -5,11 +10,6 @@ Apple's approach to interface design translated for the web: gesture-driven UI, 
 ## When to reach for it
 
 Type /apple-design when building or reviewing gesture-driven UI, spring animations, or Apple-style interfaces.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

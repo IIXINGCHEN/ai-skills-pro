@@ -1,3 +1,5 @@
 interface:
-  display_name: "Git Guardrails for Claude Code"
-  short_description: "Block dangerous git commands"
+  display_name: "Git 操作提醒"
+  short_description: "The user requests an opt-in Claude Code guardrail for risky Git actions"
+policy:
+  allow_implicit_invocation: false

@@ -1,3 +1,15 @@
+# 广告卖点 · /prod-ad-brief
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prod-ad-brief/SKILL.md) · 可自动调用
+
+<details>
+<summary>关联技能（1）</summary>
+
+- [prod-briefing-loop](../../skills/productivity/prod-briefing-loop/SKILL.md)
+
+</details>
+
+<!-- usage -->
 ## What it does
 
 Settles what an ad must sell before any design work: offer, customer, pain, reward, single action, channel, and the provable facts behind every claim. The output is a frozen Ad Brief (`posters/<slug>/brief.md`, status `FROZEN`) that every later stage (style, lexicon, render, copy) reads from.
@@ -5,11 +17,6 @@ Settles what an ad must sell before any design work: offer, customer, pain, rewa
 ## When to reach for it
 
 Type /prod-ad-brief when starting ad or poster work, or when the brief is missing or not yet `FROZEN`.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

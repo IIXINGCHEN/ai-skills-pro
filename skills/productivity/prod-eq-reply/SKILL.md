@@ -1,6 +1,6 @@
 ---
 name: prod-eq-reply
-description: "High-EQ reply assistant (Chinese-first): paste a received message or describe the situation, get 2-3 tactful reply versions (gentle, firm, humorous) with subtext decoding and a one-line rationale each. Use when the user asks for help replying, e.g. '帮我回一下', '怎么高情商回复', 'help me reply tactfully'."
+description: "Use when a real conversation needs a tactful Chinese reply. 沟通回复。"
 disable-model-invocation: true
 ---
 

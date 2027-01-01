@@ -1,3 +1,8 @@
+# 动效术语 · /animation-vocabulary
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/animation-vocabulary/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term, so the user knows what to ask for. Naming only, it does not design or build the effect.
@@ -5,11 +10,6 @@ Reverse-lookup glossary that turns a vague description of a web animation or mot
 ## When to reach for it
 
 Type /animation-vocabulary when the user asks "what's it called when…" or describes a motion effect without knowing its name.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

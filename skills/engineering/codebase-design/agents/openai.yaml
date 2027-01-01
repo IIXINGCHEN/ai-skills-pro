@@ -1,3 +1,5 @@
 interface:
-  display_name: "Codebase Design"
-  short_description: "Vocabulary for deep-module design"
+  display_name: "模块边界"
+  short_description: "A specific module needs a simpler interface and clearer responsibilities"
+policy:
+  allow_implicit_invocation: true

@@ -1,8 +1,9 @@
 ---
 name: eng-defect-lifecycle
-description: Run the end-to-end defect resolution lifecycle from RCA through verified delivery.
+description: "Use when a confirmed issue needs coordinated reproduction, repair and verification. 缺陷处理。"
 disable-model-invocation: true
 ---
+
 # Defect Resolution Lifecycle
 
 Orchestrates the full bug-fix loop as a continuous, state-tracked workflow. Advances automatically between stages and pauses only at the mandatory human RCA sign-off gate.
@@ -32,7 +33,7 @@ Stage 5: prod-execution-report (fix retrospective)
 2. **Gate (Human Sign-off)**: Present the RCA summary covering root cause, blast radius, and proposed fix strategy. Wait for explicit user approval.
 3. **Call the Skill tool with "eng-bugfix-implement"**: Apply the minimal surgical patch plus the regression test derived from the repro loop.
 4. **Call the Skill tool with "eng-validate"**: Run linters, type checks, unit tests, integration tests, and build verification. Any failure loops back to Stage 2 automatically.
-5. **Call the Skill tool with "eng-git-commit"**: Create an atomic conventional commit referencing the bug id.
+5. **After explicit commit approval, follow [eng-git-commit](../eng-git-commit/SKILL.md)**: Create an atomic conventional commit referencing the bug id.
 6. **Call the Skill tool with "prod-execution-report"**: Write the fix retrospective including divergence analysis and learnings.
 
 ## State Persistence & Resumption
@@ -62,4 +63,4 @@ If execution is interrupted, reading `.scratch/<pipeline>-state.json` resumes fr
 - [ ] Full validation suite green with zero regressions.
 - [ ] Atomic commit created referencing the bug id.
 - [ ] Fix retrospective saved to `specs/<bug-id>/`.
-- [ ] Execution record appended per `templates/execution-record.md` (executor, skill, version, permissions, steps, results, risk, report).
+- [ ] Record the following fields once alongside the run report (executor, skill, version, permissions, steps, results, risk, report).

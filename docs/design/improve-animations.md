@@ -1,21 +1,6 @@
-## What it does
+# 动效评审与改进 · /improve-animations
 
-Advisor workflow for motion quality: surveys a codebase's animation and motion code, then produces a prioritized audit and self-contained implementation plans for other agents to execute. It plans improvements; it never applies them.
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/improve-animations/SKILL.md) · 可自动调用
 
-## When to reach for it
-
-Type /improve-animations when asked to "improve the animations" or wanting a roadmap of motion fixes.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
-
-## It's working if
-
-- Findings prioritized by leverage; plans precise enough for a zero-context model to execute.
-- Source code untouched by this skill itself.
-
-## Where it fits
-
-After find-animation-opportunities; before implementation.
+<!-- usage -->
+选择 `review` 评审现有动效，`find` 寻找有价值的交互反馈。两者均为只读。`audit` 输出改进计划，`remove`、`interrupt`、`performance` 分别处理多余动画、交互中断与性能。改动后验证实际交互、减少动态效果偏好和低性能环境，记录未验证设备。

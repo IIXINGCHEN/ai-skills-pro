@@ -1,5 +1,5 @@
 interface:
-  display_name: "System Review"
-  short_description: "Perform meta-level retrospective on development workflow execution"
+  display_name: "流程改进"
+  short_description: "The user wants to revise the development process after delivery"
 policy:
   allow_implicit_invocation: false

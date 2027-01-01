@@ -1,9 +1,8 @@
 ---
 name: to-questionnaire
-description: "Turn something the user can't answer alone into a fill-in questionnaire for someone else: who it goes to, what must come back, then the drafted document. Use when the user needs facts or decisions from a specific person and can't resolve them alone."
+description: "Use when a decision requires answers from several stakeholders. 协作问卷。"
+disable-model-invocation: true
 ---
-
-
 
 Turn something the user can't answer alone into a **questionnaire**: a Markdown document they hand to one person to fill in async, or fill out together over a meeting. The recipient holds knowledge the user lacks; the questionnaire pulls it out of them.
 

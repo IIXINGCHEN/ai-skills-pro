@@ -1,0 +1,595 @@
+[
+  {
+    "title": "需求与规划",
+    "en": "Discovery and planning",
+    "skills": [
+      {
+        "name": "prod-briefing-loop",
+        "title": "需求简报",
+        "when": "the scope, audience or constraints of a deliverable are unclear"
+      },
+      {
+        "name": "prod-create-prd",
+        "title": "产品需求文档",
+        "when": "a product brief needs user stories, priorities and acceptance criteria",
+        "requires": ["prod-briefing-loop"]
+      },
+      {
+        "name": "eng-spec",
+        "title": "工程规格",
+        "when": "a feature needs requirements, design and a verification checklist under specs/"
+      },
+      {
+        "name": "eng-change-scope-funnel",
+        "title": "改动范围",
+        "when": "a proposed change needs explicit file boundaries and exclusions"
+      },
+      {
+        "name": "eng-plan",
+        "title": "实施计划",
+        "when": "an accepted engineering spec needs an ordered implementation plan"
+      },
+      {
+        "name": "grilling",
+        "title": "方案推敲",
+        "when": "a standalone proposal needs a decision interview before implementation",
+        "requires": ["domain-modeling"]
+      },
+      {
+        "name": "to-spec",
+        "title": "讨论转规格",
+        "when": "a discussion needs a specification for local review or an approved tracker",
+        "manual": true
+      },
+      {
+        "name": "to-tickets",
+        "title": "规格拆单",
+        "when": "a standalone spec needs independently testable tickets",
+        "manual": true
+      },
+      {
+        "name": "wayfinder",
+        "title": "复杂任务地图",
+        "when": "work spans several sessions and the user needs a dependency map",
+        "manual": true,
+        "requires": ["research", "prototype"]
+      },
+      {
+        "name": "triage",
+        "title": "工单分流",
+        "when": "existing issues need classification and tracker status updates",
+        "manual": true
+      },
+      {
+        "name": "to-questionnaire",
+        "title": "协作问卷",
+        "when": "a decision requires answers from several stakeholders",
+        "manual": true
+      }
+    ]
+  },
+  {
+    "title": "代码与调试",
+    "en": "Implementation and debugging",
+    "skills": [
+      {
+        "name": "eng-prime-context",
+        "title": "项目速览",
+        "when": "a first look at a repository should identify entry points and conventions"
+      },
+      {
+        "name": "eng-analyze-codebase",
+        "title": "架构梳理",
+        "when": "a repository needs a map of dependencies, layers and coupling"
+      },
+      {
+        "name": "codebase-design",
+        "title": "模块边界",
+        "when": "a specific module needs a simpler interface and clearer responsibilities"
+      },
+      {
+        "name": "domain-modeling",
+        "title": "领域术语",
+        "when": "ongoing implementation needs shared domain terminology and invariants"
+      },
+      {
+        "name": "improve-codebase-architecture",
+        "title": "架构改进建议",
+        "when": "the user wants an architecture report with ranked improvement candidates",
+        "manual": true,
+        "requires": ["codebase-design", "grilling", "domain-modeling"]
+      },
+      {
+        "name": "eng-execute",
+        "title": "按计划开发",
+        "when": "an approved engineering plan is ready for bounded implementation"
+      },
+      {
+        "name": "implement",
+        "title": "单项实现",
+        "when": "the user selects a standalone task or specific ticket for implementation",
+        "manual": true,
+        "requires": ["tdd", "eng-code-review"]
+      },
+      {
+        "name": "implement-spec",
+        "title": "整份规格实施",
+        "when": "the user wants the full set of tickets attached to an approved spec implemented",
+        "manual": true,
+        "requires": ["implement"]
+      },
+      {
+        "name": "tdd",
+        "title": "测试驱动开发",
+        "when": "a feature or fix needs a red, green and refactor cycle",
+        "requires": ["codebase-design"]
+      },
+      {
+        "name": "diagnosing-bugs",
+        "title": "疑难排查",
+        "when": "a hard-to-reproduce defect requires systematic hypothesis testing"
+      },
+      {
+        "name": "eng-bugfix-rca",
+        "title": "根因报告",
+        "when": "a reproducible bug or issue needs a documented cause before repair"
+      },
+      {
+        "name": "eng-bugfix-implement",
+        "title": "定向修复",
+        "when": "a confirmed root cause needs a focused patch and regression test"
+      },
+      {
+        "name": "prototype",
+        "title": "可行性原型",
+        "when": "a disposable experiment can resolve one design or technical uncertainty"
+      }
+    ]
+  },
+  {
+    "title": "审查与验证",
+    "en": "Review and verification",
+    "skills": [
+      {
+        "name": "eng-code-review",
+        "title": "通用代码审查",
+        "when": "a working tree, staged diff, commit range or repository needs standards and specification review"
+      },
+      {
+        "name": "eng-review-fix",
+        "title": "审查项修复",
+        "when": "a list of confirmed review findings is ready for remediation",
+        "requires": ["eng-code-review", "eng-analyze-codebase", "eng-adversarial-audit", "eng-hardening-review", "eng-validate"]
+      },
+      {
+        "name": "eng-hardening-review",
+        "title": "异常与一致性检查",
+        "when": "data integrity, partial writes or error recovery need review"
+      },
+      {
+        "name": "eng-multidimensional-audit",
+        "title": "架构与流程评估",
+        "when": "a system needs a combined architecture, data flow and scenario assessment"
+      },
+      {
+        "name": "eng-adversarial-audit",
+        "title": "设计假设复核",
+        "when": "a design review needs independent scrutiny of documented trust assumptions"
+      },
+      {
+        "name": "eng-security-audit",
+        "title": "安全规范复核",
+        "when": "a team requests a review against its documented security requirements"
+      },
+      {
+        "name": "eng-validate",
+        "title": "项目验证",
+        "when": "the project tests, build or lint checks need to run with captured results"
+      },
+      {
+        "name": "eng-completion-gate",
+        "title": "交付验收",
+        "when": "completed work needs an evidence-based verdict against acceptance criteria"
+      },
+      {
+        "name": "eng-destructive-safety-gate",
+        "title": "高影响操作确认",
+        "when": "an irreversible action requires scope confirmation and a recovery plan"
+      }
+    ]
+  },
+  {
+    "title": "开发工作流",
+    "en": "Development workflows",
+    "skills": [
+      {
+        "name": "eng-router",
+        "title": "工程任务导航",
+        "when": "the user needs help choosing a focused engineering command",
+        "manual": true
+      },
+      {
+        "name": "eng-enterprise-lifecycle",
+        "title": "规格驱动交付",
+        "when": "a team needs a phased feature workflow with an approved plan and PR readiness report",
+        "manual": true,
+        "requires": ["eng-analyze-codebase", "eng-change-scope-funnel", "eng-code-review", "eng-multidimensional-audit", "eng-adversarial-audit", "prod-briefing-loop", "eng-prime-context", "prod-create-prd", "eng-spec", "eng-plan", "eng-execute", "eng-validate", "eng-review-fix", "eng-completion-gate", "eng-git-commit", "eng-git-pr", "prod-execution-report", "eng-hardening-review"]
+      },
+      {
+        "name": "pipeline",
+        "title": "本地打包交付",
+        "when": "the user needs a local release package, global checks and retrospective",
+        "manual": true,
+        "requires": ["ask-matt", "grilling", "to-spec", "to-tickets", "implement", "wayfinder", "retro", "handoff", "improve-codebase-architecture", "tdd", "eng-code-review", "diagnosing-bugs", "prototype", "research", "domain-modeling", "web-design-guidelines", "improve-animations", "frontend-design", "implement-spec", "vis-product-design", "apple-design"]
+      },
+      {
+        "name": "pipe-ship",
+        "title": "功能开发与交付",
+        "when": "a feature needs a resumable workflow with a local handoff or explicitly authorized release",
+        "manual": true,
+        "requires": ["grilling", "to-spec", "to-tickets", "implement", "eng-code-review", "eng-review-fix", "eng-validate", "improve-codebase-architecture", "eng-review-and-ship", "eng-release-ops-lifecycle"]
+      },
+      {
+        "name": "pipe-harden",
+        "title": "存量项目整治",
+        "when": "an existing project needs scoped repairs, branch checks and an approved merge",
+        "manual": true,
+        "requires": ["eng-adversarial-audit", "eng-code-review", "eng-hardening-review", "eng-review-fix", "eng-validate"]
+      },
+      {
+        "name": "eng-onboarding-audit-lifecycle",
+        "title": "只读接手评估",
+        "when": "a team needs a read-only assessment before taking over a repository",
+        "manual": true,
+        "requires": ["eng-prime-context", "eng-analyze-codebase", "eng-multidimensional-audit", "eng-adversarial-audit", "eng-validate"]
+      },
+      {
+        "name": "eng-defect-lifecycle",
+        "title": "缺陷处理",
+        "when": "a confirmed issue needs coordinated reproduction, repair and verification",
+        "manual": true,
+        "requires": ["eng-bugfix-rca", "eng-bugfix-implement", "eng-validate", "eng-git-commit", "prod-execution-report"]
+      },
+      {
+        "name": "eng-hotfix-emergency-lifecycle",
+        "title": "紧急修复",
+        "when": "a declared production incident requires an approved hotfix and postmortem",
+        "manual": true,
+        "requires": ["eng-bugfix-rca", "eng-bugfix-implement", "eng-validate", "eng-git-commit"]
+      },
+      {
+        "name": "eng-refactor-lifecycle",
+        "title": "渐进重构",
+        "when": "a broad refactor must preserve behavior across independently verified phases",
+        "manual": true,
+        "requires": ["eng-git-pr", "eng-analyze-codebase", "eng-spec", "eng-plan", "eng-execute", "eng-multidimensional-audit", "eng-validate", "eng-git-commit"]
+      },
+      {
+        "name": "eng-review-and-fix",
+        "title": "循环审查修复",
+        "when": "the user wants iterative review and repair up to a verified local result",
+        "manual": true,
+        "requires": ["eng-review-fix", "eng-code-review", "eng-validate"]
+      },
+      {
+        "name": "eng-review-and-ship",
+        "title": "审查后交付",
+        "when": "existing changes need review, repair and an explicitly authorized delivery",
+        "manual": true,
+        "requires": ["eng-git-pr", "eng-code-review", "eng-review-fix", "eng-validate", "eng-completion-gate", "eng-git-commit"]
+      },
+      {
+        "name": "eng-release-ops-lifecycle",
+        "title": "发布窗口",
+        "when": "a production maintenance window needs rollout and recovery planning",
+        "manual": true,
+        "requires": ["eng-destructive-safety-gate", "eng-docker-update", "eng-linux-security"]
+      }
+    ]
+  },
+  {
+    "title": "工具与运维",
+    "en": "Tools and operations",
+    "skills": [
+      {
+        "name": "pr",
+        "title": "PR 正文",
+        "when": "the user wants a pull request description with evidence and merge risks"
+      },
+      {
+        "name": "eng-git-commit",
+        "title": "原子提交",
+        "when": "the user explicitly authorizes creating commits from reviewed changes",
+        "manual": true
+      },
+      {
+        "name": "eng-git-pr",
+        "title": "PR 准备与提交",
+        "when": "the user needs a branch readiness report or explicitly requests opening a PR",
+        "manual": true
+      },
+      {
+        "name": "eng-docker-update",
+        "title": "容器更新",
+        "when": "a Compose rollout needs replica health checks and recovery evidence",
+        "manual": true
+      },
+      {
+        "name": "eng-linux-security",
+        "title": "防火墙策略核对",
+        "when": "an approved firewall change needs a read-back against a trusted snapshot",
+        "manual": true
+      },
+      {
+        "name": "eng-wizard",
+        "title": "操作与配置向导",
+        "when": "a manual procedure, setup or migration needs a human-run Bash walkthrough",
+        "manual": true
+      },
+      {
+        "name": "prod-project-init",
+        "title": "项目环境初始化",
+        "when": "a repository needs its local development tools and workflow configured",
+        "manual": true
+      },
+      {
+        "name": "pi-setup",
+        "title": "Pi 配置",
+        "when": "the user requests setup of Pi Agent with a chosen provider",
+        "manual": true
+      },
+      {
+        "name": "setup-pre-commit",
+        "title": "提交前检查",
+        "when": "the project needs a Husky and lint-staged pre-commit workflow",
+        "manual": true
+      },
+      {
+        "name": "git-guardrails-claude-code",
+        "title": "Git 操作提醒",
+        "when": "the user requests an opt-in Claude Code guardrail for risky Git actions",
+        "manual": true
+      },
+      {
+        "name": "scaffold-exercises",
+        "title": "课程练习脚手架",
+        "when": "a course using ai-hero-cli needs a new exercise directory"
+      }
+    ]
+  },
+  {
+    "title": "界面与交互",
+    "en": "Interfaces and interaction",
+    "skills": [
+      {
+        "name": "frontend-design",
+        "title": "页面与组件",
+        "when": "a standalone page or component needs a visual implementation within the current design system"
+      },
+      {
+        "name": "ai-ui-enterprise-console",
+        "title": "企业管理后台",
+        "when": "a dense enterprise console needs a permissions-aware information architecture and work surfaces"
+      },
+      {
+        "name": "vis-product-design",
+        "title": "产品交互方案",
+        "when": "a product decision needs user flows, layout alternatives or a testable prototype"
+      },
+      {
+        "name": "vis-product-web",
+        "title": "响应式产品站",
+        "when": "a complete multi-section product website needs responsive implementation"
+      },
+      {
+        "name": "vis-modern-native-ui",
+        "title": "原生应用布局",
+        "when": "a native-style application needs wireframes and platform-specific UI architecture"
+      },
+      {
+        "name": "apple-design",
+        "title": "Apple 平台规范",
+        "when": "an interface needs Apple platform conventions and native interaction guidance"
+      },
+      {
+        "name": "vis-apple-portfolio",
+        "title": "个人作品集",
+        "when": "a personal brand site needs an Apple-inspired portfolio built from supplied content"
+      },
+      {
+        "name": "vis-amber-glass",
+        "title": "琥珀玻璃落地页",
+        "when": "the user specifically requests a dark amber glass landing page"
+      },
+      {
+        "name": "vis-reverse-ui",
+        "title": "参考界面分析",
+        "when": "a supplied interface reference needs layout and component analysis"
+      },
+      {
+        "name": "web-design-guidelines",
+        "title": "界面规范检查",
+        "when": "an existing web interface needs a review against published accessibility and interaction guidance"
+      },
+      {
+        "name": "animation-vocabulary",
+        "title": "动效术语",
+        "when": "a motion reference needs precise terminology before design or implementation"
+      },
+      {
+        "name": "improve-animations",
+        "title": "动效评审与改进",
+        "when": "an existing interface needs a motion review, opportunities, audit, removal, interruption or performance fixes"
+      }
+    ]
+  },
+  {
+    "title": "视觉与广告",
+    "en": "Visuals and campaigns",
+    "skills": [
+      {
+        "name": "pipe-poster",
+        "title": "广告海报制作",
+        "when": "a single offer needs a complete poster workflow from brief to visual output",
+        "manual": true,
+        "requires": ["prod-ad-brief", "vis-ad-style", "prod-ad-lexicon"]
+      },
+      {
+        "name": "prod-ad-brief",
+        "title": "广告卖点",
+        "when": "a campaign needs a confirmed audience, offer and core message",
+        "requires": ["prod-briefing-loop"]
+      },
+      {
+        "name": "vis-ad-style",
+        "title": "广告视觉方向",
+        "when": "an approved advertising brief needs one visual direction and composition",
+        "requires": ["prod-ad-brief"]
+      },
+      {
+        "name": "prod-ad-lexicon",
+        "title": "海报文案",
+        "when": "an approved brief and visual style need final copy and placement",
+        "requires": ["prod-ad-brief"]
+      },
+      {
+        "name": "vis-anime-stylize",
+        "title": "动漫风格转译",
+        "when": "a supplied character reference needs an anime stylization brief"
+      },
+      {
+        "name": "vis-vtp-3d",
+        "title": "三维角色转译",
+        "when": "a supplied visual reference needs a structured 3D character design brief"
+      },
+      {
+        "name": "vis-reverse-video",
+        "title": "视频镜头分析",
+        "when": "a supplied video needs shot timing, framing and visual technique analysis"
+      }
+    ]
+  },
+  {
+    "title": "写作与研究",
+    "en": "Writing and research",
+    "skills": [
+      {
+        "name": "prod-content-delivery-lifecycle",
+        "title": "内容交付",
+        "when": "a writing project needs a confirmed brief and reviewed final deliverable",
+        "manual": true,
+        "requires": ["prod-briefing-loop"]
+      },
+      {
+        "name": "prod-writing-fragments",
+        "title": "素材发掘",
+        "when": "a writer needs exploratory fragments before settling on a structure",
+        "manual": true
+      },
+      {
+        "name": "prod-writing-shape",
+        "title": "文章成型",
+        "when": "a writer has chosen fragments and needs a finished piece",
+        "manual": true
+      },
+      {
+        "name": "prod-eq-reply",
+        "title": "沟通回复",
+        "when": "a real conversation needs a tactful Chinese reply",
+        "manual": true
+      },
+      {
+        "name": "prod-prompt-enhancer",
+        "title": "提示词改写",
+        "when": "a rough instruction needs a clear and executable prompt"
+      },
+      {
+        "name": "prod-mine-keywords",
+        "title": "关键词调研",
+        "when": "search interest in an AI topic needs evidence and keyword prioritization"
+      },
+      {
+        "name": "research",
+        "title": "资料研究",
+        "when": "a factual question needs primary sources and a cited synthesis"
+      },
+      {
+        "name": "teach",
+        "title": "分阶段教学",
+        "when": "a learner requests a sequence of lessons, exercises and learning records",
+        "manual": true
+      },
+      {
+        "name": "wait-what",
+        "title": "换个方式解释",
+        "when": "the user asks for a clearer explanation of a previous answer",
+        "manual": true
+      },
+      {
+        "name": "writing-for-agents",
+        "title": "智能体文档",
+        "when": "an agent-facing instruction document needs concise references and constraints"
+      }
+    ]
+  },
+  {
+    "title": "协作与复盘",
+    "en": "Collaboration and reflection",
+    "skills": [
+      {
+        "name": "ask-matt",
+        "title": "任务路径选择",
+        "when": "the user requests a map of planning and learning workflows",
+        "manual": true
+      },
+      {
+        "name": "cog-axiom",
+        "title": "决策框架",
+        "when": "the user requests an explicit reasoning framework for a complex decision",
+        "manual": true
+      },
+      {
+        "name": "handoff",
+        "title": "任务交接",
+        "when": "another worker needs a handoff with decisions, blockers and next actions",
+        "manual": true
+      },
+      {
+        "name": "prod-compress-context",
+        "title": "上下文压缩",
+        "when": "a continuing session needs a short checkpoint to fit its context window",
+        "manual": true
+      },
+      {
+        "name": "prod-export-session",
+        "title": "会话导出",
+        "when": "the user explicitly requests an archive of the current session",
+        "manual": true
+      },
+      {
+        "name": "prod-execution-report",
+        "title": "实施报告",
+        "when": "a completed implementation needs a record of plan deviations and verification evidence"
+      },
+      {
+        "name": "prod-system-review",
+        "title": "流程改进",
+        "when": "the user wants to revise the development process after delivery",
+        "manual": true
+      },
+      {
+        "name": "retro",
+        "title": "会话复盘",
+        "when": "a finished work session needs a retrospective on recurring friction",
+        "manual": true,
+        "requires": ["writing-for-agents"]
+      },
+      {
+        "name": "pipe-distill",
+        "title": "方法提炼",
+        "when": "authorized source material needs to become a reusable skill",
+        "manual": true
+      }
+    ]
+  }
+]

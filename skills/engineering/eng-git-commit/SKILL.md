@@ -1,6 +1,7 @@
 ---
 name: eng-git-commit
-description: Prepare and create atomic, well-formatted Git commits safely. Load when staging changes, writing commit messages, or committing work.
+description: "Use when the user explicitly authorizes creating commits from reviewed changes. 原子提交。"
+disable-model-invocation: true
 ---
 
 # Git Workflow
@@ -56,16 +57,7 @@ git commit -m "<type>(<scope>): <concise summary>" -m "<optional detailed body e
 - `chore`: Maintenance, dependencies, or configuration updates
 
 ### 4. Push to Upstream (only on explicit user instruction)
-Push only when the user has explicitly asked for it in this run. Verify the active branch and push safely:
-```bash
-BRANCH="$(git branch --show-current)"
-if git rev-parse --abbrev-ref --symbolic-full-name "@{u}" >/dev/null 2>&1; then
-  git push origin "$BRANCH"
-else
-  git push -u origin "$BRANCH"
-fi
-```
-Never push as a default step; pipelines embedding this skill rely on their own push-authorization gates.
+Confirm the selected remote, branch, reviewed commit and upstream mapping. Stop for a detached HEAD, unexpected target or divergent history. Use the explicitly approved remote and branch for a normal push. Only establish new tracking if requested. Read back the remote ref and compare its commit ID with the approved local revision. If status is unclear, reconcile before retrying.
 ---
 
 ## Checkable Completion Criteria

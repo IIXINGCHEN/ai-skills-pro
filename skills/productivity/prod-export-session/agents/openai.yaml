@@ -1,5 +1,5 @@
 interface:
-  display_name: "Export Session"
-  short_description: "Export session logs, history, and artifacts into markdown"
+  display_name: "会话导出"
+  short_description: "The user explicitly requests an archive of the current session"
 policy:
   allow_implicit_invocation: false

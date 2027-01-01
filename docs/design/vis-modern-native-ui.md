@@ -1,3 +1,8 @@
+# 原生应用布局 · /vis-modern-native-ui
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/vis-modern-native-ui/SKILL.md) · 可自动调用
+
+<!-- usage -->
 # vis-modern-native-ui
 
 ## What it does

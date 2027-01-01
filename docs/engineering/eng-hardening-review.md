@@ -1,3 +1,8 @@
+# 异常与一致性检查 · /eng-hardening-review
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-hardening-review/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Performs a deep hardening audit on two axes: data integrity (real data sources, schema consistency across layers, migration compatibility) and error-handling completeness across six failure surfaces (API, file, database, network, configuration, input).
@@ -5,11 +10,6 @@ Performs a deep hardening audit on two axes: data integrity (real data sources, 
 ## When to reach for it
 
 Type /eng-hardening-review before release candidates, after wiring new data flows, or whenever mock-to-real replacement needs verification.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

@@ -55,4 +55,4 @@
 
 - lessons：
 - [ ] 已合并入 PROJECT.md（版本历史/未验证项/风险/环境教训/待办）
-- [ ] 通用 lessons 已写入 AGENTS.md / MEMORY.md
+- [ ] 项目内复盘已记录，跨项目建议仅列入报告

@@ -1,3 +1,5 @@
 interface:
-  display_name: "Prototype"
-  short_description: "Prototype to answer a design question"
+  display_name: "可行性原型"
+  short_description: "A disposable experiment can resolve one design or technical uncertainty"
+policy:
+  allow_implicit_invocation: true

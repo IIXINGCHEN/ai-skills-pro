@@ -1,3 +1,5 @@
 interface:
-  display_name: "Multi-Dimensional Audit"
-  short_description: "Holistic 3D code review: spatial topology, solid data-flow, and reverse threat deduction"
+  display_name: "架构与流程评估"
+  short_description: "A system needs a combined architecture, data flow and scenario assessment"
+policy:
+  allow_implicit_invocation: true

@@ -1,3 +1,5 @@
 interface:
-  display_name: "Pi Agent Setup"
-  short_description: "Configure Pi Agent with DeepSeek, Ant-Ling and ZenMux providers from scratch"
+  display_name: "Pi 配置"
+  short_description: "The user requests setup of Pi Agent with a chosen provider"
+policy:
+  allow_implicit_invocation: false

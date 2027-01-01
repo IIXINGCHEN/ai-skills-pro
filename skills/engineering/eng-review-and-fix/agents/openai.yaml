@@ -1,5 +1,5 @@
 interface:
-  display_name: "Review and Fix"
-  short_description: "One-command review-to-green remediation loop with verification, stopping before delivery"
+  display_name: "循环审查修复"
+  short_description: "The user wants iterative review and repair up to a verified local result"
 policy:
   allow_implicit_invocation: false

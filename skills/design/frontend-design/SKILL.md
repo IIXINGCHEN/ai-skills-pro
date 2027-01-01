@@ -1,9 +1,7 @@
 ---
 name: frontend-design
-description: "Approach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's."
+description: "Use when a standalone page or component needs a visual implementation within the current design system. 页面与组件。"
 ---
-
-
 
 # Frontend Design
 

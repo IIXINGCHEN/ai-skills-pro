@@ -1,5 +1,5 @@
 interface:
-  display_name: "Poster"
-  short_description: "Offer to 9:16 conversion poster plus compliant Moments post"
+  display_name: "广告海报制作"
+  short_description: "A single offer needs a complete poster workflow from brief to visual output"
 policy:
   allow_implicit_invocation: false

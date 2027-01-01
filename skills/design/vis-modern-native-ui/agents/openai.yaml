@@ -1,3 +1,5 @@
 interface:
-  display_name: "Modern Native UI Architect"
-  short_description: "Two-phase 2026 standards UI architect: wireframe and schema confirmation, then production single-file code"
+  display_name: "原生应用布局"
+  short_description: "A native-style application needs wireframes and platform-specific UI architecture"
+policy:
+  allow_implicit_invocation: true

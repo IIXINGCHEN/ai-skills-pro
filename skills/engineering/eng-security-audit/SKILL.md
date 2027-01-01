@@ -1,6 +1,6 @@
 ---
 name: eng-security-audit
-description: Run a structured, evidence-first security audit of a codebase. Use for full security audits, vulnerability reviews, or pen-test-style assessments of code, APIs, services, CLIs, and libraries.
+description: "Use when a team requests a review against its documented security requirements. 安全规范复核。"
 ---
 
 # Security Audit: Structured Vulnerability Assessment

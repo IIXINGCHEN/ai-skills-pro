@@ -1,8 +1,9 @@
 ---
 name: eng-router
-description: Browse the engineering capability map and choose the right workflow or reusable skill for the current task.
+description: "Use when the user needs help choosing a focused engineering command. 工程任务导航。"
 disable-model-invocation: true
 ---
+
 # Engineering Skill Router
 
 Use this skill to choose a focused engineering workflow. It is an index, not a global execution protocol. Skills remain independently usable and should be composed only when the task benefits from the handoff.
@@ -52,16 +53,15 @@ Use this skill to choose a focused engineering workflow. It is an index, not a g
 - `eng-git-commit`: create atomic, reviewable commits.
 - `/eng-git-pr`: prepare or submit a pull request under explicit human control.
 - `/eng-docker-update`: update Compose images with health and rollback checks.
-- `/eng-linux-security`: apply host firewall and intrusion-defense changes.
+- `/eng-linux-security`: verify a site-approved firewall change against its snapshot.
 
 ## Invocation boundary
 
-User-invoked skills (triggered by the user, then executed by the agent as a protocol; the user does not run the steps by hand):
-`/eng-enterprise-lifecycle`, `/eng-review-and-fix`, `/eng-review-and-ship`, `/eng-defect-lifecycle`, `/eng-hotfix-emergency-lifecycle`, `/eng-onboarding-audit-lifecycle`, `/eng-refactor-lifecycle`, `/eng-release-ops-lifecycle`, `/eng-git-pr`, `/eng-docker-update`, `/eng-linux-security`.
+Choose one entry and check its current invocation policy. For a manual entry, present the command and wait for the user to select it. In an explicitly selected workflow, read the referenced stage instructions from the installed library and preserve the caller's scope. Stop at missing dependencies or permissions. External writes, commits and production changes need their own authorization.
 
-All other skills in the tables above are model-invoked: the router may call them via the Skill tool only when the current workflow requires them. It never uses a Skill Tool call to reach a user-invoked skill.
-
-When routing a multi-stage pipeline (e.g. `/pipe-ship`), keep grill → spec → tickets in one unbroken context and start implementation from the ticket with a fresh session - see `pipe-ship`'s Session and context discipline.
+- Working tree, staged files, repository or named baseline: use `eng-code-review` with the matching scope.
+- One local ticket: use `/implement`. All tickets of one specification: use `/implement-spec`.
+- Resumable feature delivery: use `/pipe-ship` with a local default. For a release archive use `/pipeline`.
 
 ## Routing rule
 

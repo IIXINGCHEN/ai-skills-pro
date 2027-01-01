@@ -1,9 +1,7 @@
 ---
 name: pr
-description: "用 Summary/Evidence/Merge Danger 模板写 PR body（PR 描述正文）。"
+description: "Use when the user wants a pull request description with evidence and merge risks. PR 正文。"
 ---
-
-
 
 Use this template for writing the PR body:
 

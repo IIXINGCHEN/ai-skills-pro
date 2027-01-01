@@ -1,3 +1,4 @@
+import { resolveSkills } from './catalog.mjs';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
@@ -12,6 +13,8 @@ const excludedDirectories = new Set(['.agents', '.dsh-vision-toolkit', '.git', '
 const textExtensions = new Set(['.css', '.html', '.js', '.json', '.md', '.mjs', '.yaml', '.yml']);
 const discoveredSkills = new Set();
 const bareNameToBuckets = new Map();
+const manualSkills = new Set();
+const invocations = [];
 let errors = 0;
 let warnings = 0;
 let totalSkills = 0;
@@ -311,6 +314,31 @@ for (const bucket of buckets) {
     if (frontmatter) {
       if (frontmatter.name !== entry.name) error('Frontmatter name does not match folder in ' + skillMdPath);
       if (typeof frontmatter.description !== 'string' || !frontmatter.description.trim()) error('Missing string description in ' + skillMdPath);
+      if (frontmatter['disable-model-invocation'] === true) manualSkills.add(entry.name);
+    }
+    const body = skillContent.slice(frontmatterMatch[0].length);
+    const installed = resolveSkills([entry.name]);
+    for (const file of walkFiles(skillDir).filter(file => file.endsWith('.md'))) {
+      const content = file === skillMdPath ? body : fs.readFileSync(file, 'utf8');
+      for (const [, target] of content.matchAll(/\x60skill:([a-z0-9-]+)\x60/g)) {
+        if (!installed.has(target)) error(file + ' requires missing installed skill ' + target);
+      }
+      for (const [, link] of content.matchAll(/\]\((\.\.\/[^)]+\/SKILL\.md)\)/g)) {
+        const dir = path.dirname(path.resolve(path.dirname(file), link));
+        if (installed.get(path.basename(dir)) !== dir) error(file + ' has unavailable stage ' + link);
+      }
+    }
+    for (const [, template] of body.matchAll(/\x60(templates\/[\w./-]+)\x60/g)) {
+      if (!fs.existsSync(path.resolve(skillDir, template))) error('Missing template in ' + skillMdPath + ': ' + template);
+    }
+    for (const match of body.matchAll(/call the Skill tool with ["\x60]([a-z0-9-]+)["\x60]/gi)) {
+      if (!installed.has(match[1])) error(entry.name + ' requires missing installed skill ' + match[1]);
+      invocations.push({ source: entry.name, target: match[1] });
+    }
+    for (const match of body.matchAll(/\]\(((?:\.\.?\/|[\w-]+\/)?[\w./-]+\.[a-z0-9]+)(?:#[^)]*)?\)/gi)) {
+      if (!fs.existsSync(path.resolve(skillDir, match[1]))) {
+        error('Missing local reference in ' + skillMdPath + ': ' + match[1]);
+      }
     }
 
     if (!fs.existsSync(yamlPath)) {
@@ -321,8 +349,8 @@ for (const bucket of buckets) {
         if (!metadata.interface || typeof metadata.interface.display_name !== 'string' || !metadata.interface.display_name.trim()) {
           error('Missing interface.display_name string in ' + yamlPath);
         }
-        if (frontmatter?.['disable-model-invocation'] === true && metadata.policy?.allow_implicit_invocation !== false) {
-          error(skillDir + ' disables model invocation but metadata policy is not false');
+        if (manualSkills.has(entry.name) !== (metadata.policy?.allow_implicit_invocation === false)) {
+          error(skillDir + ' has different Claude and Codex invocation policies');
         }
       }
     }
@@ -338,10 +366,16 @@ for (const [bareName, bucketList] of bareNameToBuckets) {
   }
 }
 
+for (const { source, target } of invocations) {
+  if (!bareNameToBuckets.has(target)) error(source + ' calls missing skill ' + target);
+  if (manualSkills.has(target)) error(source + ' calls manual-only skill ' + target);
+}
+
 // 2. Validate shipped prose and structured reference files.
 for (const filePath of walkFiles(rootDir)) {
   if (!textExtensions.has(path.extname(filePath).toLowerCase())) continue;
   const content = fs.readFileSync(filePath, 'utf8');
+  if (/[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(content)) error('Unexpected control character in ' + filePath);
   if (content.includes('\u2014')) error('em-dash found in ' + filePath);
 }
 for (const jsonPath of walkFiles(path.join(rootDir, 'skills')).filter((filePath) => filePath.endsWith('.json'))) parseJson(jsonPath);
@@ -352,7 +386,14 @@ const pluginPath = path.join(rootDir, '.claude-plugin', 'plugin.json');
 const pkg = parseJson(packagePath);
 const plugin = parseJson(pluginPath);
 const marketplacePath = path.join(rootDir, '.claude-plugin', 'marketplace.json');
-if (fs.existsSync(marketplacePath)) parseJson(marketplacePath);
+const marketplace = parseJson(marketplacePath);
+if (!marketplace?.name || typeof marketplace.owner?.name !== 'string' || !marketplace.owner.name.trim()) {
+  error('Missing marketplace name or owner.name');
+}
+const entries = Array.isArray(marketplace?.plugins) ? marketplace.plugins : [];
+const listing = entries.find(item => item?.name === plugin?.name);
+if (listing?.source !== './') error('The local marketplace plugin must use source ./');
+if (listing?.version !== pkg?.version || plugin?.version !== pkg?.version) error('Plugin version mismatch');
 
 if (pkg && plugin) {
   const packageSkills = Array.isArray(pkg.skills) ? pkg.skills : [];
@@ -380,24 +421,14 @@ if (pkg && plugin) {
   }
 }
 
-// 4. Validate published skill counts against discovery.
-const readmePath = path.join(rootDir, 'README.md');
-const readmeZhPath = path.join(rootDir, 'README.zh-CN.md');
-const readme = fs.readFileSync(readmePath, 'utf8');
-const readmeZh = fs.readFileSync(readmeZhPath, 'utf8');
-const countChecks = [
-  [readme, totalSkills + ' skills', readmePath],
-  [readme, 'skills-' + totalSkills + '-blue', readmePath],
-  [readme, 'validation-' + totalSkills + '%2F' + totalSkills + '%20pass', readmePath],
-  [readme, 'all ' + totalSkills + ' skills', readmePath],
-  [readmeZh, totalSkills + ' 个技能', readmeZhPath],
-  [readmeZh, 'skills-' + totalSkills + '-blue', readmeZhPath],
-  [readmeZh, 'validation-' + totalSkills + '%2F' + totalSkills + '%20pass', readmeZhPath],
-  [readmeZh, '全部 ' + totalSkills + ' 个技能', readmeZhPath]
-];
-countChecks.forEach(([content, expected, filePath]) => {
-  if (!content.includes(expected)) error('Published skill count is stale in ' + filePath + ': missing ' + expected);
-});
+for (const file of ['README.md', 'README.zh-CN.md', 'CATALOG.md', 'CATALOG.zh-CN.md']) {
+  const contents = fs.readFileSync(path.join(rootDir, file), 'utf8');
+  for (const match of contents.matchAll(/\]\(([^)#]+\.md)\)/g)) {
+    if (!match[1].includes(':') && !fs.existsSync(path.join(rootDir, match[1]))) {
+      error('Broken documentation link in ' + file + ': ' + match[1]);
+    }
+  }
+}
 
 // 5. Validate the Apple template fixture, syntax, and explicit render-sink contract.
 const appleSchemaPath = path.join(rootDir, 'skills', 'design', 'vis-apple-portfolio', 'references', 'data-contract.json');

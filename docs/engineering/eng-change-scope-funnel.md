@@ -1,3 +1,8 @@
+# 改动范围 · /eng-change-scope-funnel
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-change-scope-funnel/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Converts a task into an explicit change whitelist through four stages: keyword net, call-chain trace, blast radius classification, and whitelist contract. Prevents collateral edits by making everything outside the whitelist off-limits.
@@ -5,11 +10,6 @@ Converts a task into an explicit change whitelist through four stages: keyword n
 ## When to reach for it
 
 The agent invokes it between planning and execution, before risky changes, or whenever a planned edit might touch shared code. Users can type /eng-change-scope-funnel to demand a scoped whitelist before authorizing work.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

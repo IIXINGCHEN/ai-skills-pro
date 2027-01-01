@@ -1,8 +1,9 @@
 ---
 name: eng-git-pr
-description: Prepare and submit a GitHub pull request for the current branch.
+description: "Use when the user needs a branch readiness report or explicitly requests opening a PR. PR 准备与提交。"
 disable-model-invocation: true
 ---
+
 # Git Pull Request
 
 Prepare and create a GitHub Pull Request for the current branch.
@@ -21,7 +22,7 @@ Default mode is **readiness-only**: prepare the branch, verify all checks, and p
 **Hard rules:** Never force push to `main`, `master`, `release`, `production`, or any protected branch under any instruction. Pushing without an explicit user request is prohibited even when readiness is green.
 
 ## Prerequisites
-- Branch pushed to remote.
+- For creation, verify the approved source branch already exists on the chosen remote at the reviewed head SHA. Drafting and readiness checks work without a push.
 - GitHub CLI (`gh`) available and authenticated, or generate markdown for manual submission.
 
 ## Process
@@ -67,21 +68,15 @@ Evidence priority: screenshots and recorded test output first, manual notes last
 - Closes #<issue-id>
 ```
 
-### 3. Create PR
-```bash
-# Never pass the PR body through shell double quotes: the template requires
-# triple-backtick code fences, and unquoted heredoc content keeps backticks
-# and $() from ever being interpreted by the shell.
-PR_BODY_FILE="$(mktemp /tmp/pr-body.XXXXXX.md)"
-cat > "$PR_BODY_FILE" <<'PR_BODY_EOF'
-<markdown-body>
-PR_BODY_EOF
-gh pr create --base <base-branch> --title "<title>" --body-file "$PR_BODY_FILE"
-rm -f "$PR_BODY_FILE"
-```
----
+### 3. Submit and verify
+
+1. Record the approved repository, source, base and exact head SHA. Check for an existing request on that source and base before creating one. A handoff or draft body is PR PENDING.
+2. With explicit approval use the GitHub CLI with explicit repository, head, base and title. Pass the reviewed Markdown through --body-file using a private temporary file. Keep the operation scoped to the already pushed branch.
+3. Query the provider for the PR URL, state, base, source repository and head SHA. Report PR OPENED only after they match the approved target and revision. If the result is ambiguous, report UNKNOWN and query the existing request before retrying. Record a rejected request as FAILED. Clean up only the temporary body file created for this run.
 
 ## Checkable Completion Criteria
+
+
 
 - [ ] Readiness report shows every gate green: clean rebase state, validation green, conventional history, drafted description.
 - [ ] PR body leads with a visual summary, shows before/after evidence (screenshots or test output preferred), and states the merge danger as one-way/two-way door plus blast radius.

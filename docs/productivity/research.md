@@ -1,3 +1,8 @@
+# 资料研究 · /research
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/research/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Spins up a background agent to investigate a question against primary sources (official docs, source code, specs, first-party APIs), not secondary write-ups, and writes the findings with cited sources to a single Markdown file while you keep working.
@@ -5,11 +10,6 @@ Spins up a background agent to investigate a question against primary sources (o
 ## When to reach for it
 
 Type /research when you need sourced facts but don't want to block on reading.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

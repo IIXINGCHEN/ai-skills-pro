@@ -1,9 +1,7 @@
 ---
 name: web-design-guidelines
-description: "1. Fetch the latest guidelines from the source URL below 2. Read the specified files (or prompt user for files/pattern) 3. Check against all rules in the fetched guidelines 4. Output findings in the terse file:line format"
+description: "Use when an existing web interface needs a review against published accessibility and interaction guidance. 界面规范检查。"
 ---
-
-
 
 # Web Interface Guidelines
 

@@ -1,3 +1,8 @@
+# 可行性原型 · /prototype
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prototype/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Builds throwaway code that answers one question. LOGIC branch: a single shareable HTML file driving a state machine through hard-to-reason cases. UI branch: several radically different UI variations on one route, switchable via URL param and floating bar.
@@ -5,11 +10,6 @@ Builds throwaway code that answers one question. LOGIC branch: a single shareabl
 ## When to reach for it
 
 Type /prototype when a design question needs a runnable answer instead of more discussion.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

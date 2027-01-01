@@ -1,5 +1,5 @@
 interface:
-  display_name: "AI Skills Router"
-  short_description: "Router and lifecycle orchestrator mapping all skills in ai-skills-pro"
+  display_name: "工程任务导航"
+  short_description: "The user needs help choosing a focused engineering command"
 policy:
   allow_implicit_invocation: false

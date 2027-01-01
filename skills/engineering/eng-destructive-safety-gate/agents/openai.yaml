@@ -1,3 +1,5 @@
 interface:
-  display_name: "Destructive Safety Gate"
-  short_description: "Two-confirmation gate for irreversible operations with recovery artifacts"
+  display_name: "高影响操作确认"
+  short_description: "An irreversible action requires scope confirmation and a recovery plan"
+policy:
+  allow_implicit_invocation: true

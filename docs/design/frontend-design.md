@@ -1,3 +1,8 @@
+# 页面与组件 · /frontend-design
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/frontend-design/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Design-lead approach to distinctive visual identity: deliberate, opinionated choices about palette, typography, and layout grounded in the brief's subject matter, never templated defaults.
@@ -5,11 +10,6 @@ Design-lead approach to distinctive visual identity: deliberate, opinionated cho
 ## When to reach for it
 
 Type /frontend-design when building new UI or reshaping existing UI with a distinct point of view.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

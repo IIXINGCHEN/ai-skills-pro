@@ -1,3 +1,5 @@
 interface:
-  display_name: "Bugfix Root Cause Analysis"
-  short_description: "Isolate defect root causes into reproducible RCA"
+  display_name: "根因报告"
+  short_description: "A reproducible bug or issue needs a documented cause before repair"
+policy:
+  allow_implicit_invocation: true

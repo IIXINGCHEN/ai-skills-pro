@@ -1,8 +1,9 @@
 ---
 name: eng-hotfix-emergency-lifecycle
-description: Run the emergency production hotfix lifecycle for an active P0 or P1 incident.
+description: "Use when a declared production incident requires an approved hotfix and postmortem. 紧急修复。"
 disable-model-invocation: true
 ---
+
 # Emergency Hotfix Lifecycle
 
 Provides the fast lane for production incidents: minimum ceremony with maximum safety rails. Skips full SDD freezing by design and compensates with a mandatory postmortem.
@@ -63,4 +64,4 @@ Record pipeline progress in `.scratch/<pipeline>-state.json`:
 - [ ] Explicit human approval captured before applying any production-behavior change.
 - [ ] Minimal diff committed on the hotfix branch with smoke tests green; PR opened. Merge only with explicit user approval.
 - [ ] Postmortem document completed after stabilization.
-- [ ] Execution record appended per `templates/execution-record.md` (executor, skill, version, permissions, steps, results, risk, report).
+- [ ] Record the following fields once alongside the run report (executor, skill, version, permissions, steps, results, risk, report).

@@ -1,3 +1,8 @@
+# 产品交互方案 · /vis-product-design
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/vis-product-design/SKILL.md) · 可自动调用
+
+<!-- usage -->
 # vis-product-design
 
 ## What it does

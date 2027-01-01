@@ -1,3 +1,5 @@
 interface:
-  display_name: "Plan Feature"
-  short_description: "Create executable step-by-step implementation plans"
+  display_name: "实施计划"
+  short_description: "An accepted engineering spec needs an ordered implementation plan"
+policy:
+  allow_implicit_invocation: true

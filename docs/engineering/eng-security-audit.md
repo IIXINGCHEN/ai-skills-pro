@@ -1,10 +1,15 @@
+# 安全规范复核 · /eng-security-audit
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-security-audit/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Runs a full structured security audit of a codebase in six phases: survey the target and plan coverage, hunt each surface with isolated reviewers, force every candidate through an independent challenger, record findings in a strict verdict taxonomy, verify the final records with fresh eyes, and report from the records only.
 
 ## When to reach for it
 
-Type /eng-security-audit, or the agent reaches for it when you ask for a security audit, a vulnerability review, or a pen-test-style assessment of code, APIs, services, CLIs, or libraries.
+Type /eng-security-audit when you ask for a security audit, a vulnerability review, or a pen-test-style assessment of code, APIs, services, CLIs, or libraries.
 
 Guidance mode is the default: security questions and focused reviews use only the relevant parts. The full six-phase workflow runs only on an explicit audit request.
 
@@ -15,9 +20,6 @@ eng-adversarial-audit is a single-pass adversarial review: fast, broad, dual-tag
 
 **Does a clean run mean the code is secure?**
 No. It means the covered surfaces produced no proven findings under the evidence bar used. The report states exactly what was covered, deferred, and left unknown, so you know where the assurance ends.
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

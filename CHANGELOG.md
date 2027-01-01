@@ -1,5 +1,29 @@
 # Changelog
 
+## 2.4.0-rc.1 (local, unreleased)
+
+- Verify workflow dependencies and require evidence before delivery.
+- Scope project records to the current run. Review fixes until checks pass or the repair limit is reached.
+
+Motion review and discovery now use `improve-animations review` and `improve-animations find`, replacing `review-animations` and `find-animation-opportunities`.
+
+Removed duplicate commands. Existing installations should use the following entry points after updating. The default pipe-ship outcome is a local handoff.
+
+- `grill-me` → `grilling`
+- `grill-with-docs` → `grilling`
+- `pipe-grill-plan` → `grilling`
+- `pipe-to-spec` → `to-spec`
+- `pipe-to-tickets` → `to-tickets`
+- `pipe-implement` → `implement`
+- `pipe-code-tdd` → `tdd`
+- `pipe-review-diff` → `eng-code-review`
+- `pipe-code-improve-architecture` → `improve-codebase-architecture`
+- `code-review` → `eng-code-review`
+- `prod-domain-model` → `domain-modeling`
+- `prod-writing-for-agents` → `writing-for-agents`
+- `wizard` → `eng-wizard`
+- `onekey-chain` → `pipe-ship`
+
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
@@ -47,7 +71,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **New `prod-eq-reply` skill** (productivity): high-EQ reply assistant, Chinese-first. Paste a received message or describe the situation; it decodes subtext, flags landmines, picks from a 6-principle library, and delivers 2-3 send-ready versions (gentle/firm/humorous) each with a one-line rationale. Red lines: no manipulation or deception, no fabricated facts, bullying/harassment routed to formal channels. User-invoked only.
 
 ### Changed
-- **Upstream-referenced method upgrades** (referenced `mattpocock/skills` @2237a04 as a method reference; all content rewritten in our own words, no verbatim copying; our `eng-`/`pipe-`/`prod-` prefix scheme kept as the intentional fork):
+- **Upstream-referenced method upgrades** (referenced `mattpocock/skills` @2237a04 as a method reference; includes verbatim and adapted material, see THIRD_PARTY_NOTICES.md; our `eng-`/`pipe-`/`prod-` prefix scheme kept as the intentional fork):
   - `eng-bugfix-rca`: full feedback-loop discipline: 10-rung loop-construction ladder (failing test → HTTP script → CLI snapshot diff → headless browser → packet replay → minimal harness → property/fuzz → version bisection → old-vs-new differential → HITL fallback); loop-sharpening triple check (faster / sharper / stabler); flaky-bug "raise-the-repro-rate" branch (never fake a deterministic repro); explicit "no loop, stop" gate at the end of Phase 1 (list what was tried, ask the user for environment access / redacted artifacts / prod instrumentation permission); regression tests must sit on the correct seam, and "no correct seam exists" is reported as an architecture finding.
   - `pipe-review-diff`: three-dot merge-base as the comparison base with ref/diff preflight (fail fast on bad ref or empty diff) before spawning parallel reviewers; Standards axis gains its own smell baseline plus adjudication rules (project-documented standards beat the baseline; baseline is always advisory; skip what the toolchain already enforces).
   - `pipe-to-spec`: terminology challenge: stop and clarify on the spot when user wording conflicts with the project glossary or is fuzzy; propose the canonical term.

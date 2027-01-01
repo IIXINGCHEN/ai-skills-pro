@@ -1,3 +1,5 @@
 interface:
-  display_name: "Apple Design"
-  short_description: "Apple's fluid interface design philosophy translated for the web"
+  display_name: "Apple 平台规范"
+  short_description: "An interface needs Apple platform conventions and native interaction guidance"
+policy:
+  allow_implicit_invocation: true

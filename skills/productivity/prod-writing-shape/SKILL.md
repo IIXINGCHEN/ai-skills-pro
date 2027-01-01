@@ -1,6 +1,6 @@
 ---
 name: prod-writing-shape
-description: "Writing exploit phase (Chinese-first): turn a fixed pile of raw fragments into an article paragraph by paragraph; every concept is grounded before use, the opening is chosen by the user, each agreed block is written to disk immediately. Use when fragments exist and it is time to draft, e.g. '开始成文', 'shape my draft'."
+description: "Use when a writer has chosen fragments and needs a finished piece. 文章成型。"
 disable-model-invocation: true
 ---
 

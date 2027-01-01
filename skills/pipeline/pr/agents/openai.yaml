@@ -1,3 +1,5 @@
 interface:
-  display_name: "PR"
-  short_description: "Write a PR body that's fast to review"
+  display_name: "PR 正文"
+  short_description: "The user wants a pull request description with evidence and merge risks"
+policy:
+  allow_implicit_invocation: true

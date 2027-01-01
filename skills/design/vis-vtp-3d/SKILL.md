@@ -1,6 +1,6 @@
 ---
 name: vis-vtp-3d
-description: "A structured visual translation protocol (VTP-3D-01) that compiles a reusable prompt package for turning real human portrait photographs into high-end, 3D animation feature-film characters (Pixar/DreamWorks/Disney quality) while preserving recognizable facial likeness. Delivers prompt specs, not rendered images."
+description: "Use when a supplied visual reference needs a structured 3D character design brief. 三维角色转译。"
 ---
 
 # VTP-3D-01: 3D Animated Movie Portrait Visual Translation & Prompt Compiler

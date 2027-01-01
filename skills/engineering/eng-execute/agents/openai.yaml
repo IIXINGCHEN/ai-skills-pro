@@ -1,3 +1,5 @@
 interface:
-  display_name: "Execute Plan"
-  short_description: "Systematically implement tasks from an approved plan"
+  display_name: "按计划开发"
+  short_description: "An approved engineering plan is ready for bounded implementation"
+policy:
+  allow_implicit_invocation: true

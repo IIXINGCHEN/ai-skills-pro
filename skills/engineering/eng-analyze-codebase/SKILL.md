@@ -1,6 +1,6 @@
 ---
 name: eng-analyze-codebase
-description: Analyze codebase architecture, directory topology, design patterns, and dependency graphs. Use when onboarding, planning refactorings, auditing architecture, or evaluating project structure.
+description: "Use when a repository needs a map of dependencies, layers and coupling. 架构梳理。"
 ---
 
 # Analyze Codebase

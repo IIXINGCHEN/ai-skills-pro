@@ -1,20 +1,15 @@
+# 原子提交 · /eng-git-commit
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-git-commit/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## What it does
 
 Manages atomic conventional git commits, branch synchronization, and safe upstream pushing.
 
 ## When to reach for it
 
-Type /eng-git-commit, or the agent reaches for it when staging and committing code.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
-
-## It's working if
-
-- The skill executes with clear step-by-step progress and verifiable completion gates.
-- Intermediate artifacts or inspection commands are visible and eng-validated before moving to the next stage.
+Type /eng-git-commit when staging and committing code.
 
 ## Where it fits
 

@@ -1,8 +1,9 @@
 ---
 name: prod-content-delivery-lifecycle
-description: Run the end-to-end content delivery lifecycle from brief alignment through final delivery.
+description: "Use when a writing project needs a confirmed brief and reviewed final deliverable. 内容交付。"
 disable-model-invocation: true
 ---
+
 # Content Delivery Lifecycle
 
 Orchestrates non-code deliverables through the Briefing Loop with automatic progression between stages, pausing only for the human Brief sign-off.

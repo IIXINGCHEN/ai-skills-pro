@@ -1,4 +1,6 @@
-# Changelog
+# Pi 配置历史
+
+以下版本记录仅用于追溯。当前配置规则见 [SKILL.md](SKILL.md)。
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 风格的精简版。版本号遵循 [SemVer](https://semver.org/lang/zh-CN/)。
 
@@ -6,8 +8,8 @@
 
 ### 新增
 
-- **坑 11**：推理模型 thinking 死循环, , 长代码生成任务"光想不干"（实测 Ling-3.1-flash + 超详细规格 prompt + `reasoning_effort=high`：5 分钟 9300+ 个 `thinking_delta`、约 9 万字符，零 text、零 tool call，最后空返回）。根因：思考越长越觉得"还没想完美"，输出预算被 thinking 烧光（坑 8 同家族，但这次是零产出）。解法：prompt 明令"禁止在思考中写代码/画草图，直接调 write 工具落盘" + `--thinking low`；止损线：超 3 分钟零输出直接杀掉降档重跑。token 账：一次空跑约 2.3 万 thinking token（计入 output 最贵档），四次空跑超当日成功产出总和。
-- **坑 12**：`pi -p` 在 stdin 不 EOF 时假死（后台 exec 场景）, , 进程零 CPU（`do_epoll_wait`）、零 socket，十几分钟不动。根因：pi 把管道 stdin 当"前置 prompt 输入"等 EOF。解法：所有非交互 `pi -p` 一律 `</dev/null`。判别：`cat /proc/<pid>/wchan` + socket 数为 0 + 无 CPU 增长。
+- **坑 11**：推理模型 thinking 死循环， 长代码生成任务"光想不干"（实测 Ling-3.1-flash + 超详细规格 prompt + `reasoning_effort=high`：5 分钟 9300+ 个 `thinking_delta`、约 9 万字符，零 text、零 tool call，最后空返回）。根因：思考越长越觉得"还没想完美"，输出预算被 thinking 烧光（坑 8 同家族，但这次是零产出）。解法：prompt 明令"禁止在思考中写代码/画草图，直接调 write 工具落盘" + `--thinking low`；止损线：超 3 分钟零输出直接杀掉降档重跑。token 账：一次空跑约 2.3 万 thinking token（计入 output 最贵档），四次空跑超当日成功产出总和。
+- **坑 12**：`pi -p` 在 stdin 不 EOF 时假死（后台 exec 场景）， 进程零 CPU（`do_epoll_wait`）、零 socket，十几分钟不动。根因：pi 把管道 stdin 当"前置 prompt 输入"等 EOF。解法：所有非交互 `pi -p` 一律 `</dev/null`。判别：`cat /proc/<pid>/wchan` + socket 数为 0 + 无 CPU 增长。
 - **§7 验证**新增：长代码生成任务 3 分钟零输出按坑 11 处理；后台/自动化 `pi -p` 必须 `</dev/null`（坑 12）。
 
 ### 修订
@@ -48,7 +50,7 @@
 
 - **SKILL.md description / 标题副文**改为三 provider 表述（DeepSeek + Ant-Ling + ZenMux）。
 - **Q3 thinking 档说明**新增"Gemini 的 xhigh 在 thinkingLevelMap 里映射回 high"提示，避免用户期待 xhigh 在 Gemini 上有差异行为。
-- **§4 写配置文件**改为"按选中 provider 合并写入同一 `providers` 对象", , 多 provider 共存时不要相互覆盖。
+- **§4 写配置文件**改为"按选中 provider 合并写入同一 `providers` 对象"， 多 provider 共存时不要相互覆盖。
 - **8 个坑**：原 7 个坑数表述全部同步更新。
 
 ### 不做的事（有意）

@@ -1,3 +1,5 @@
 interface:
-  display_name: "Security Audit"
-  short_description: "Six-phase structured vulnerability audit with independent verification"
+  display_name: "安全规范复核"
+  short_description: "A team requests a review against its documented security requirements"
+policy:
+  allow_implicit_invocation: true

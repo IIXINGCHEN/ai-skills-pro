@@ -1,9 +1,7 @@
 ---
 name: codebase-design
-description: "Design deep modules: a lot of behaviour behind a small interface, placed at a clean seam, testable through that interface. Use this language and these principles wherever code is being designed or restructured."
+description: "Use when a specific module needs a simpler interface and clearer responsibilities. 模块边界。"
 ---
-
-
 
 # Codebase Design
 

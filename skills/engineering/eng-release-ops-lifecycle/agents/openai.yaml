@@ -1,5 +1,5 @@
 interface:
-  display_name: "Release Ops Lifecycle"
-  short_description: "Release window automation with rollback plans"
+  display_name: "发布窗口"
+  short_description: "A production maintenance window needs rollout and recovery planning"
 policy:
   allow_implicit_invocation: false

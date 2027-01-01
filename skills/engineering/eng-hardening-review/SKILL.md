@@ -1,6 +1,6 @@
 ---
 name: eng-hardening-review
-description: Audit data integrity and error handling across API, file, database, network, configuration, and input failure surfaces. Use before release or after implementation.
+description: "Use when data integrity, partial writes or error recovery need review. 异常与一致性检查。"
 ---
 
 # Hardening Review: Data Integrity & Error Handling

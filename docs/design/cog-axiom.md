@@ -1,3 +1,8 @@
+# 决策框架 · /cog-axiom
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/cog-axiom/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## What it does
 
 Provides the AxiomOS cognitive principles library: eight immutable engineering principles, a security kernel, compliance constraints, deliverable and artifact standards, and deep-reasoning protocols. Pure reference domain with no operational workflow.
@@ -10,9 +15,6 @@ The agent consults it to ground architecture decisions and enforce delivery stan
 
 **Where did the 10 operational modes go?**
 They were removed to eliminate duplication with the native engineering skills. The mapping lives in the SKILL.md replacement table; the prompt enhancement mode was migrated to the standalone prod-prompt-enhancer skill.
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

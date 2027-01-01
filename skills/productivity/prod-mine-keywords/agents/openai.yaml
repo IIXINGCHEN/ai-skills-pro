@@ -1,3 +1,5 @@
 interface:
-  display_name: "Mine AI Keywords"
-  short_description: "Discover breakout AI search keywords for SEO and SaaS opportunities"
+  display_name: "关键词调研"
+  short_description: "Search interest in an AI topic needs evidence and keyword prioritization"
+policy:
+  allow_implicit_invocation: true

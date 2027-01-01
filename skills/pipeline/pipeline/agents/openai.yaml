@@ -1,3 +1,5 @@
 interface:
-  display_name: "Delivery Pipeline"
-  short_description: "Run one delivery through the full pipeline: requirements to implementation to release, with gated quality loops"
+  display_name: "本地打包交付"
+  short_description: "The user needs a local release package, global checks and retrospective"
+policy:
+  allow_implicit_invocation: false

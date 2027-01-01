@@ -1,5 +1,5 @@
 interface:
-  display_name: "Compress Context"
-  short_description: "Summarize active session history into compact checkpoint"
+  display_name: "上下文压缩"
+  short_description: "A continuing session needs a short checkpoint to fit its context window"
 policy:
   allow_implicit_invocation: false

@@ -1,8 +1,9 @@
 ---
 name: prod-project-init
-description: Initialize a repository-specific development environment and setup guide.
+description: "Use when a repository needs its local development tools and workflow configured. 项目环境初始化。"
 disable-model-invocation: true
 ---
+
 # Project Init & Setup
 
 Detect project build systems, dependencies, environment variables, and generate a step-by-step local setup guide.

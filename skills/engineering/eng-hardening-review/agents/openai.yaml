@@ -1,3 +1,5 @@
 interface:
-  display_name: "Hardening Review"
-  short_description: "Data integrity plus six-surface error handling deep audit"
+  display_name: "异常与一致性检查"
+  short_description: "Data integrity, partial writes or error recovery need review"
+policy:
+  allow_implicit_invocation: true

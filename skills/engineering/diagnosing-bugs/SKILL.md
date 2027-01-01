@@ -1,9 +1,7 @@
 ---
 name: diagnosing-bugs
-description: "A discipline for hard bugs. Skip phases only when explicitly justified."
+description: "Use when a hard-to-reproduce defect requires systematic hypothesis testing. 疑难排查。"
 ---
-
-
 
 # Diagnosing Bugs
 

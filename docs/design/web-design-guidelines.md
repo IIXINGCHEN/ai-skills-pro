@@ -1,3 +1,8 @@
+# 界面规范检查 · /web-design-guidelines
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/web-design-guidelines/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Audits UI code against the published web-interface-guidelines rule set (layout, typography, color, accessibility). It fetches the rules fresh before each review, reads the files under review, and reports violations in the rule set's compact `file:line` format.
@@ -6,11 +11,6 @@ Audits UI code against the published web-interface-guidelines rule set (layout, 
 
 Type /web-design-guidelines when asked to review UI, check accessibility, or audit a design.
 
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
-
 ## It's working if
 
 - Violations reported per the rule set's prescribed format.
@@ -18,4 +18,4 @@ Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard
 
 ## Where it fits
 
-UI review gates; pairs with review-animations for motion-specific checks.
+UI review gates; pairs with improve-animations for motion-specific checks.

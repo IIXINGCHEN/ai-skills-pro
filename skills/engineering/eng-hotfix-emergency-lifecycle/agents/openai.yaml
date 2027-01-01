@@ -1,5 +1,5 @@
 interface:
-  display_name: "Emergency Hotfix"
-  short_description: "Fast-track P0/P1 incident response with mandatory postmortem"
+  display_name: "紧急修复"
+  short_description: "A declared production incident requires an approved hotfix and postmortem"
 policy:
   allow_implicit_invocation: false

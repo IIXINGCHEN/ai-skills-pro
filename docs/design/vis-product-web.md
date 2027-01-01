@@ -1,3 +1,8 @@
+# 响应式产品站 · /vis-product-web
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/vis-product-web/SKILL.md) · 可自动调用
+
+<!-- usage -->
 # vis-product-web
 
 ## What it does

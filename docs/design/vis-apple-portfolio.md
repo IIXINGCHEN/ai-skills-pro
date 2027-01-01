@@ -1,3 +1,8 @@
+# 个人作品集 · /vis-apple-portfolio
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/vis-apple-portfolio/SKILL.md) · 可自动调用
+
+<!-- usage -->
 # vis-apple-portfolio: Apple-Grade Personal Portfolio & Landing Page Generator
 
 ## Overview

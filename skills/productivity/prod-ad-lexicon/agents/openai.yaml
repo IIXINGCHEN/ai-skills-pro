@@ -1,3 +1,5 @@
 interface:
-  display_name: "Ad Lexicon"
-  short_description: "Fuzzy wishes into precise visual terms, compliant Copy Lock, render prompt"
+  display_name: "海报文案"
+  short_description: "An approved brief and visual style need final copy and placement"
+policy:
+  allow_implicit_invocation: true

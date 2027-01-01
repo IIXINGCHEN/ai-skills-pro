@@ -1,21 +1,13 @@
-## What it does
+# 整份规格实施 · /implement-spec
 
-Takes a spec plus its tickets and implements them with a small crew: an exploration subagent maps the territory first, then implementer subagents work tickets in parallel, then a merger integrates.
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/implement-spec/SKILL.md) · 手动调用
 
-## When to reach for it
+<details>
+<summary>关联技能（1）</summary>
 
-Type /implement-spec, or the agent reaches for it when a spec with tickets is ready and the work is big enough to parallelise.
+- [implement](../../skills/engineering/implement/SKILL.md)
 
-## Common questions
+</details>
 
-**Does this skill work across multiple AI agent tools?**
-Yes. It follows the Agent Skills standard used across compatible harnesses.
-
-## It's working if
-
-- The skill executes with clear step-by-step progress and verifiable completion gates.
-- Exploration notes are saved outside the repo so every implementer shares the same map.
-
-## Where it fits
-
-Implementing a specced feature with parallel subagents and a controlled merge.
+<!-- usage -->
+按依赖顺序处理整份规格中的工单。独立工单可使用隔离工作树并行处理，合并结果后执行整体验收。

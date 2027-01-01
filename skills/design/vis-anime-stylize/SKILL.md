@@ -1,6 +1,6 @@
 ---
 name: vis-anime-stylize
-description: "Compile a reusable translation package (biometric mapping + image-model prompt spec + audit checklist) that turns a real human portrait photo into a clean, vibrant Japanese anime-style (cel-shaded) character illustration while preserving facial identity, hair color, expression, clothing, and composition. Delivers prompts, not rendered images."
+description: "Use when a supplied character reference needs an anime stylization brief. 动漫风格转译。"
 ---
 
 # Anime Portrait Stylize (Japanese Cel-Shaded Illustration)

@@ -1,5 +1,5 @@
 interface:
-  display_name: "Distill"
-  short_description: "Distill how someone thinks into a runnable skill"
+  display_name: "方法提炼"
+  short_description: "Authorized source material needs to become a reusable skill"
 policy:
   allow_implicit_invocation: false

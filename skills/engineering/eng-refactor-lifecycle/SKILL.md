@@ -1,8 +1,9 @@
 ---
 name: eng-refactor-lifecycle
-description: Run the behavior-preserving progressive refactoring lifecycle for legacy systems.
+description: "Use when a broad refactor must preserve behavior across independently verified phases. 渐进重构。"
 disable-model-invocation: true
 ---
+
 # Progressive Refactoring Lifecycle
 
 Modernizes legacy code through strangler-style incremental steps where behavior preservation is contractually enforced and every step is regression-verified.
@@ -40,7 +41,7 @@ Stage 7: Commit plus user-run PR delivery
 4. **Call the Skill tool with "eng-execute"**: Refactor in small steps. After every step, run the characterization tests plus affected suite subset; any behavioral drift halts and reverts the step immediately.
 5. **Call the Skill tool with "eng-multidimensional-audit"**: Verify no coupling regressions, dead code residue, or consistency hazards were introduced.
 6. **Call the Skill tool with "eng-validate"**: Full linters, types, tests, and build must pass with zero regressions.
-7. **Call the Skill tool with "eng-git-commit"; then tell the user to run `/eng-git-pr`.**: Deliver atomic commits per phase with a PR summarizing behavior-preservation evidence.
+7. **After explicit commit approval, follow [eng-git-commit](../eng-git-commit/SKILL.md); then tell the user to run `/eng-git-pr`.**: Deliver atomic commits per phase with a PR summarizing behavior-preservation evidence.
 
 ## State Persistence & Resumption
 
@@ -68,4 +69,4 @@ Record pipeline progress in `.scratch/<pipeline>-state.json`:
 - [ ] Every executed step validated against characterization tests with zero behavioral drift.
 - [ ] Post-refactor audit and full validation suite both green.
 - [ ] Phase-level atomic commits delivered via PR.
-- [ ] Execution record appended per `templates/execution-record.md` (executor, skill, version, permissions, steps, results, risk, report).
+- [ ] Record the following fields once alongside the run report (executor, skill, version, permissions, steps, results, risk, report).

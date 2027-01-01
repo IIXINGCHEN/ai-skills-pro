@@ -1,6 +1,6 @@
 ---
 name: eng-code-review
-description: Review code changes or repositories against engineering standards and the originating spec. Use before merge, release, or architecture-sensitive changes.
+description: "Use when a working tree, staged diff, commit range or repository needs standards and specification review. 通用代码审查。"
 ---
 
 # Code Review
@@ -14,6 +14,12 @@ Perform structured, high-signal technical code review with actionable feedback, 
 - **Minimal, Actionable Feedback**: Provide concrete code snippets or diffs rather than vague complaints.
 - **Zero Placeholder Policy (Strict Profile)**: In strict mode, reject any TODOs, mock data, stub implementations, or unhandled errors.
 ---
+## Baseline and evidence
+
+For a named baseline verify both revisions, then review the merge-base range with git diff <base>...HEAD. For local changes compare the actual index and working tree to the recorded baseline, including new files. Distinguish pre-existing edits. Report empty ranges or missing revisions explicitly.
+
+Review standards and requirements separately. Cite the relevant repository rule or acceptance criterion alongside each finding. Mark missing specifications as unverified. Use separate passes when independent workers are unavailable. Report a single prioritized list and avoid duplicate findings.
+
 ## Profiles & Scopes
 
 - **Scopes**:

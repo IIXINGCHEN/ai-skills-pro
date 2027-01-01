@@ -1,5 +1,5 @@
 interface:
-  display_name: "Ship"
-  short_description: "Idea to production: grill, spec, tickets, implement, review, deliver, deploy"
+  display_name: "功能开发与交付"
+  short_description: "A feature needs a resumable workflow with a local handoff or explicitly authorized release"
 policy:
   allow_implicit_invocation: false

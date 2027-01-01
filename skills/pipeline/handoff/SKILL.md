@@ -1,9 +1,10 @@
 ---
 name: handoff
-description: "Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS - not the current workspace."
+description: "Use when another worker needs a handoff with decisions, blockers and next actions. 任务交接。"
+disable-model-invocation: true
 ---
 
-
+Start with a timestamp and timezone. Record the relevant branch, revision and outstanding checks. Tell the next worker to recheck changeable claims against live sources before proceeding.
 
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS - not the current workspace.
 

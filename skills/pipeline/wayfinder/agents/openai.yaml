@@ -1,5 +1,5 @@
 interface:
-  display_name: "Wayfinder"
-  short_description: "Map a large effort as decision tickets"
+  display_name: "复杂任务地图"
+  short_description: "Work spans several sessions and the user needs a dependency map"
 policy:
   allow_implicit_invocation: false

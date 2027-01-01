@@ -1,3 +1,8 @@
+# 协作问卷 · /to-questionnaire
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/to-questionnaire/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## What it does
 
 Turns something the user can't answer alone into a questionnaire for a knowledgeable recipient. It interviews the user only about the send (who receives it, what they need back), then drafts gap-targeted questions ordered most-important-first.
@@ -5,11 +10,6 @@ Turns something the user can't answer alone into a questionnaire for a knowledge
 ## When to reach for it
 
 Type /to-questionnaire when a decision needs facts only someone else holds.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

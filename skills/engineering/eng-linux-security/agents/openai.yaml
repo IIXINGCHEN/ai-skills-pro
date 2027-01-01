@@ -1,6 +1,5 @@
 interface:
-  display_name: "Linux Security Guard"
-  short_description: "Deploy port scan detection and automated firewall defenses"
-
+  display_name: "防火墙策略核对"
+  short_description: "An approved firewall change needs a read-back against a trusted snapshot"
 policy:
   allow_implicit_invocation: false

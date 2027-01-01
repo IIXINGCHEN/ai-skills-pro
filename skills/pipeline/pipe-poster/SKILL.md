@@ -1,6 +1,6 @@
 ---
 name: pipe-poster
-description: "Run the poster loop for one offer: brief, style, lexicon, render, proofread, Moments post, delivery. One gated, resumable run per poster."
+description: "Use when a single offer needs a complete poster workflow from brief to visual output. 广告海报制作。"
 disable-model-invocation: true
 ---
 

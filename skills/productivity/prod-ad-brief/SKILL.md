@@ -1,6 +1,6 @@
 ---
 name: prod-ad-brief
-description: "Pin down what an ad must sell before any design work: offer, customer, pain, reward, single action, channel, and the provable facts behind every claim, frozen as an Ad Brief. Use when the user wants a poster, promo image, social ad, or ad copy and the offer is thin or unclear."
+description: "Use when a campaign needs a confirmed audience, offer and core message. 广告卖点。"
 ---
 
 # Ad Brief

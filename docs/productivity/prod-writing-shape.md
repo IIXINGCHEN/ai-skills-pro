@@ -1,3 +1,8 @@
+# 文章成型 · /prod-writing-shape
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prod-writing-shape/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## 它做什么 / What it does
 
 写作 exploit 阶段的中文 skill：把已冻结的素材堆一段一段长成文章。每个概念先"接地"（读者自带或前文已建）后使用；开头给 2 到 3 个候选由用户选定；每段达成一致立刻落盘；素材堆缺料就点名，不编造。

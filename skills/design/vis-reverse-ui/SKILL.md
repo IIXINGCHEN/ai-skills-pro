@@ -1,6 +1,6 @@
 ---
 name: vis-reverse-ui
-description: "Reverse engineer or clone a web UI, screenshot, or mockup into exact design tokens and atomic CSS specifications: spacing, colors, typography read from computed styles. Use when copying, replicating, or extracting a look into reusable tokens."
+description: "Use when a supplied interface reference needs layout and component analysis. 参考界面分析。"
 ---
 
 # UI Visual Reverse Engineering & Atomic Token Extraction

@@ -1,5 +1,5 @@
 interface:
-  display_name: "To Spec"
-  short_description: "Turn a conversation into a spec"
+  display_name: "讨论转规格"
+  short_description: "A discussion needs a specification for local review or an approved tracker"
 policy:
   allow_implicit_invocation: false

@@ -1,7 +1,9 @@
 ---
 name: cog-axiom
-description: Architecture, security, compliance, context, and delivery reference guidance. Use when a task needs one of these principles or standards; consult only the relevant module.
+description: "Use when the user requests an explicit reasoning framework for a complex decision. 决策框架。"
+disable-model-invocation: true
 ---
+
 # Cognitive Architecture Principles Library
 
 A reference-oriented library for architecture decisions, engineering quality, security guidance, compliance, context management, and deliverable standards. Its guidance is scoped to the current task and never overrides the host agent's system, developer, user, or platform instructions. It does not define agent identity, authority, security ownership, or runtime policy.

@@ -1,5 +1,5 @@
 interface:
-  display_name: "Improve Codebase Architecture"
-  short_description: "Find and grill architecture improvements"
+  display_name: "架构改进建议"
+  short_description: "The user wants an architecture report with ranked improvement candidates"
 policy:
   allow_implicit_invocation: false

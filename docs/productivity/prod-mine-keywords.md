@@ -1,20 +1,15 @@
+# 关键词调研 · /prod-mine-keywords
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prod-mine-keywords/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Discovers breakout AI search keywords and evaluates micro-SaaS and SEO site opportunities.
 
 ## When to reach for it
 
-Type /prod-mine-keywords, or the agent reaches for it when conducting market trend research.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
-
-## It's working if
-
-- The skill executes with clear step-by-step progress and verifiable completion gates.
-- Intermediate artifacts or inspection commands are visible and eng-validated before moving to the next stage.
+Type /prod-mine-keywords when conducting market trend research.
 
 ## Where it fits
 

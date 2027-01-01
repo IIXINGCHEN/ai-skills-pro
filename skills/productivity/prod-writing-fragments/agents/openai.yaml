@@ -1,5 +1,5 @@
 interface:
-  display_name: "Writing Fragments"
-  short_description: "Chinese-first writing explore: grilling interviews that mine raw fragments, append-only, never structures"
+  display_name: "素材发掘"
+  short_description: "A writer needs exploratory fragments before settling on a structure"
 policy:
   allow_implicit_invocation: false

@@ -1,6 +1,6 @@
 ---
 name: eng-bugfix-implement
-description: Implement the surgical patch and regression test laid out in an existing RCA report (the rca.md produced by eng-bugfix-rca). Use only when that report already exists; never as the starting point for a bug.
+description: "Use when a confirmed root cause needs a focused patch and regression test. 定向修复。"
 ---
 
 # Bugfix Implement

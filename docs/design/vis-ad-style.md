@@ -1,3 +1,15 @@
+# 广告视觉方向 · /vis-ad-style
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/design/vis-ad-style/SKILL.md) · 可自动调用
+
+<details>
+<summary>关联技能（1）</summary>
+
+- [prod-ad-brief](../../skills/productivity/prod-ad-brief/SKILL.md)
+
+</details>
+
+<!-- usage -->
 ## What it does
 
 Routes a FROZEN Ad Brief to one visual style and writes a Style Spec: style route, palette tokens with hex codes, type pairing, canvas zone map, and a staged value-leap hero scene.
@@ -5,11 +17,6 @@ Routes a FROZEN Ad Brief to one visual style and writes a Style Spec: style rout
 ## When to reach for it
 
 Type /vis-ad-style after prod-ad-brief freezes the brief.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

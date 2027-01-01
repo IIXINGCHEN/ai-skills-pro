@@ -1,23 +1,15 @@
-## What it does
+# 循环审查修复 · /eng-review-and-fix
 
-Chains code review and remediation into a single automatic loop: each pass reviews changes across six dimensions, triages findings by severity, applies surgical fixes, and re-validates; the full cycle repeats across 3 to 5 convergence passes before a consolidated resolution report is archived.
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-review-and-fix/SKILL.md) · 手动调用
 
-## When to reach for it
+<details>
+<summary>关联技能（3）</summary>
 
-Type /eng-review-and-fix before committing or opening a PR, or whenever review findings need to be resolved end to end without manually alternating between eng-code-review and eng-review-fix.
+- [eng-review-fix](../../skills/engineering/eng-review-fix/SKILL.md)
+- [eng-code-review](../../skills/engineering/eng-code-review/SKILL.md)
+- [eng-validate](../../skills/engineering/eng-validate/SKILL.md)
 
-## Common questions
+</details>
 
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
-
-## It's working if
-
-- At least three passes ran even when earlier passes came back clean.
-- The loop stops only on a clean pass, a documented escalation at the 5-pass cap, or explicitly deferred human decisions.
-- Every finding ends as Resolved, Deferred, or Not Reproducible with evidence.
-- The consolidated report records the full iteration history and final verdict.
-
-## Where it fits
-
-Quality gate between implementation and git delivery inside the enterprise lifecycle.
+<!-- usage -->
+在本地处理审查发现。首次审查干净且必要检查通过即可结束。修复后复核受影响范围，同一失败最多修复三轮。验收记录每个问题的依据、实际命令和剩余风险。

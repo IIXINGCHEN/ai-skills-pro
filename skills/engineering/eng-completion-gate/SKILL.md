@@ -1,6 +1,6 @@
 ---
 name: eng-completion-gate
-description: Produce an evidence-backed completion verdict distinguishing DONE, accepted risks, and BLOCKED. Load when evaluating feature completion before final delivery.
+description: "Use when completed work needs an evidence-based verdict against acceptance criteria. 交付验收。"
 ---
 
 # Completion Gate

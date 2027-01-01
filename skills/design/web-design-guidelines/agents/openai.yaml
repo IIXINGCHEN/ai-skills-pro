@@ -1,3 +1,5 @@
 interface:
-  display_name: "Web Design Guidelines"
-  short_description: "Audit UI code against the published web interface guidelines"
+  display_name: "界面规范检查"
+  short_description: "An existing web interface needs a review against published accessibility and interaction guidance"
+policy:
+  allow_implicit_invocation: true

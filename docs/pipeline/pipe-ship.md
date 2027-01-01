@@ -1,25 +1,26 @@
-## What it does
+# 功能开发与交付 · /pipe-ship
 
-Runs the full engineering loop for one feature: grill the idea, freeze the spec, split tracer-bullet tickets, implement, review, deepen the architecture, then deliver and deploy to production. Eight stages, one at a time, each with a gate, resumable from `specs/<feature-slug>/RUN.md`.
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/pipeline/pipe-ship/SKILL.md) · 手动调用
 
-## When to reach for it
+<details>
+<summary>关联技能（10）</summary>
 
-Type `/pipe-ship <feature-slug>` when a feature should go from raw idea to production without losing the thread between stages. Use it for any unit of work large enough to deserve a spec.
+- [grilling](../../skills/pipeline/grilling/SKILL.md)
+- [to-spec](../../skills/pipeline/to-spec/SKILL.md)
+- [to-tickets](../../skills/pipeline/to-tickets/SKILL.md)
+- [implement](../../skills/engineering/implement/SKILL.md)
+- [eng-code-review](../../skills/engineering/eng-code-review/SKILL.md)
+- [eng-review-fix](../../skills/engineering/eng-review-fix/SKILL.md)
+- [eng-validate](../../skills/engineering/eng-validate/SKILL.md)
+- [improve-codebase-architecture](../../skills/pipeline/improve-codebase-architecture/SKILL.md)
+- [eng-review-and-ship](../../skills/engineering/eng-review-and-ship/SKILL.md)
+- [eng-release-ops-lifecycle](../../skills/engineering/eng-release-ops-lifecycle/SKILL.md)
 
-## Common questions
+</details>
 
-**Does ship replace the stage skills?**
-No. It conducts them: `pipe-grill-plan`, `pipe-to-spec`, `pipe-to-tickets`, `pipe-implement`, `eng-code-review`, `pipe-code-improve-architecture`, `eng-review-and-ship`, `eng-release-ops-lifecycle`.
+<!-- usage -->
+## 使用方式
 
-**Can I skip the production deploy?**
-Yes. Stage 8 is skippable when the team deploys by pulling the pushed branch on the server; the skip is recorded in `RUN.md`.
+使用 /pipe-ship <slug> 启动或恢复一个功能。默认交付本地改动和验证报告。只有明确选择交付或发布后才进入对应阶段。
 
-## It's working if
-
-- Every stage gate is recorded in `RUN.md`.
-- Push and deploy each happened only after your explicit authorization.
-- A release report exists for every production deploy, with a rollback plan.
-
-## Where it fits
-
-The flagship pipeline of the `pipeline` bucket. Deepen candidates it surfaces start new `pipe-ship` runs of their own.
+规格、工单、报告与运行记录保存在 specs/<slug>/ 下。恢复时核实基线、分支、已有改动和测试结果。已经完成的外部操作先查实际状态。

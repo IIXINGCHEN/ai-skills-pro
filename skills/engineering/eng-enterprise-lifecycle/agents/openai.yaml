@@ -1,5 +1,5 @@
 interface:
-  display_name: "Enterprise Lifecycle"
-  short_description: "Automated 13-stage enterprise development pipeline orchestrator with quality gates"
+  display_name: "规格驱动交付"
+  short_description: "A team needs a phased feature workflow with an approved plan and PR readiness report"
 policy:
   allow_implicit_invocation: false

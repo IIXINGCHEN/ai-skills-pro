@@ -1,3 +1,8 @@
+# 沟通回复 · /prod-eq-reply
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/productivity/prod-eq-reply/SKILL.md) · 手动调用
+
+<!-- usage -->
 ## What it does
 
 Turns a difficult incoming message into 2-3 tactful, send-ready replies (gentle / firm / humorous), each with subtext decoding and a one-line rationale. Chinese-first; English supported. Pure advisory skill: it drafts, the user sends.

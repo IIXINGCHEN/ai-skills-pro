@@ -1,6 +1,6 @@
 ---
 name: pipe-distill
-description: "Distill how someone thinks into a runnable skill: mental models, decision heuristics, expression DNA, anti-patterns, and honesty boundaries. Use when the user asks to distill a person or topic, e.g. 'distill Feynman', 'make a Munger perspective skill', 'create a perspective on how X thinks'."
+description: "Use when authorized source material needs to become a reusable skill. 方法提炼。"
 disable-model-invocation: true
 ---
 

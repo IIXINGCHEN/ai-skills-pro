@@ -1,3 +1,8 @@
+# 交付验收 · /eng-completion-gate
+
+[任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-completion-gate/SKILL.md) · 可自动调用
+
+<!-- usage -->
 ## What it does
 
 Audits every completion claim against verifiable evidence artifacts and issues one of three verdicts: DONE, DONE-WITH-ACCEPTED-RISKS, or BLOCKED. Blocks unverified completion claims by treating missing artifacts as unmet criteria.
@@ -5,11 +10,6 @@ Audits every completion claim against verifiable evidence artifacts and issues o
 ## When to reach for it
 
 The agent invokes it at the end of any pipeline, stage, or task before declaring completion. Users can also type /eng-completion-gate to force an evidence audit of any claimed-done work.
-
-## Common questions
-
-**Does this skill work across multiple AI agent tools?**
-Yes. It supports Claude Code, OpenAI Codex, DeepSeek Harness (DSH), and standard Agent Skills ecosystem tools.
 
 ## It's working if
 

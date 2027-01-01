@@ -1,3 +1,5 @@
 interface:
-  display_name: "Cognitive Architecture Principles"
-  short_description: "Reference architecture, security, context, and delivery guidance"
+  display_name: "决策框架"
+  short_description: "The user requests an explicit reasoning framework for a complex decision"
+policy:
+  allow_implicit_invocation: false

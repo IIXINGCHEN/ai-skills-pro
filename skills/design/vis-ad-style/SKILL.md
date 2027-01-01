@@ -1,6 +1,6 @@
 ---
 name: vis-ad-style
-description: "Route a frozen Ad Brief to one visual style and write it down as a Style Spec: style route, palette tokens with hex codes, type, canvas zone map, and the value-leap hero scene. Use when choosing the look of a poster, social ad, or promo image, or when the user names a style such as Swiss Grid, Bento, or editorial collage."
+description: "Use when an approved advertising brief needs one visual direction and composition. 广告视觉方向。"
 ---
 
 # Ad Style
