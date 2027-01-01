@@ -1,5 +1,5 @@
 interface:
   display_name: "通用代码审查"
-  short_description: "A working tree, staged diff, commit range or repository needs standards and specification review"
+  short_description: "A diff, commit range or repository needs review, including an explicit Ultracode deep review"
 policy:
   allow_implicit_invocation: true

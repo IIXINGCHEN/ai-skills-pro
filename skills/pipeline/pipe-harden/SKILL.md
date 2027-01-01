@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Harden
 
+For an explicit --profile ultracode request, use the [numbered review handoff](../../engineering/eng-code-review/references/workflow-handoff.md) at the review stage.
+
 `/pipe-harden <project-dir>` takes an existing project through audit, fix, test, re-fix until green, then ships the result through the full GitHub flow. One stage at a time, gated, resumable. This is the fix loop; for building new features use `pipe-ship`.
 
 Stages: audit -> fix -> test -> re-fix loop -> green gate -> ship (branch -> PR -> CI -> review -> merge).

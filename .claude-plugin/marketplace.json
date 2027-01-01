@@ -5,7 +5,7 @@
     {
       "name": "ai-skills-pro",
       "description": "Task-based skills for planning, development, design and delivery with explicit workflow selection.",
-      "version": "2.4.0-rc.1",
+      "version": "2.5.0-rc.1",
       "source": "./"
     }
   ],

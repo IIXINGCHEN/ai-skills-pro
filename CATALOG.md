@@ -42,14 +42,14 @@ Choose a command for its usage notes. Manual entries require explicit selection.
 
 | Use when | Command | Invocation |
 | --- | --- | --- |
-| a working tree, staged diff, commit range or repository needs standards and specification review | [/eng-code-review](docs/engineering/eng-code-review.md) | Auto |
-| a list of confirmed review findings is ready for remediation | [/eng-review-fix](docs/engineering/eng-review-fix.md) | Auto |
+| a diff, commit range or repository needs review, including an explicit Ultracode deep review | [/eng-code-review](docs/engineering/eng-code-review.md) | Auto |
+| confirmed findings or approved Ultracode IDs need scoped fixes | [/eng-review-fix](docs/engineering/eng-review-fix.md) | Auto |
 | data integrity, partial writes or error recovery need review | [/eng-hardening-review](docs/engineering/eng-hardening-review.md) | Auto |
 | a system needs a combined architecture, data flow and scenario assessment | [/eng-multidimensional-audit](docs/engineering/eng-multidimensional-audit.md) | Auto |
 | a design review needs independent scrutiny of documented trust assumptions | [/eng-adversarial-audit](docs/engineering/eng-adversarial-audit.md) | Auto |
 | a team requests a review against its documented security requirements | [/eng-security-audit](docs/engineering/eng-security-audit.md) | Auto |
-| the project tests, build or lint checks need to run with captured results | [/eng-validate](docs/engineering/eng-validate.md) | Auto |
-| completed work needs an evidence-based verdict against acceptance criteria | [/eng-completion-gate](docs/engineering/eng-completion-gate.md) | Auto |
+| project checks or independent verification of review fixes are requested | [/eng-validate](docs/engineering/eng-validate.md) | Auto |
+| completed work or numbered review fixes need an evidence-based verdict against acceptance criteria | [/eng-completion-gate](docs/engineering/eng-completion-gate.md) | Auto |
 | an irreversible action requires scope confirmation and a recovery plan | [/eng-destructive-safety-gate](docs/engineering/eng-destructive-safety-gate.md) | Auto |
 
 ## Development workflows

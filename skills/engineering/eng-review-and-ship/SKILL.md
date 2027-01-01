@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Review and deliver
 
+For an explicit --profile ultracode request, use the [numbered review handoff](../eng-code-review/references/workflow-handoff.md) at the review stage.
+
 ## Scope and recovery
 
 Identify the repository, target branch, requested outcome and reviewed baseline. Record the branch, head SHA, scope, checks, fixes and pending action in the project run record. Use an existing run directory or specs/<feature>/reports/. Resume after comparing the current tree and remote state with that record. A changed revision invalidates the earlier verdict and delivery approval.

@@ -1,5 +1,5 @@
 interface:
   display_name: "审查项修复"
-  short_description: "A list of confirmed review findings is ready for remediation"
+  short_description: "Confirmed findings or approved Ultracode IDs need scoped fixes"
 policy:
   allow_implicit_invocation: true

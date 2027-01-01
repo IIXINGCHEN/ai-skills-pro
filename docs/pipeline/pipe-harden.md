@@ -3,13 +3,14 @@
 [任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/pipeline/pipe-harden/SKILL.md) · 手动调用
 
 <details>
-<summary>关联技能（5）</summary>
+<summary>关联技能（6）</summary>
 
 - [eng-adversarial-audit](../../skills/engineering/eng-adversarial-audit/SKILL.md)
 - [eng-code-review](../../skills/engineering/eng-code-review/SKILL.md)
 - [eng-hardening-review](../../skills/engineering/eng-hardening-review/SKILL.md)
 - [eng-review-fix](../../skills/engineering/eng-review-fix/SKILL.md)
 - [eng-validate](../../skills/engineering/eng-validate/SKILL.md)
+- [eng-completion-gate](../../skills/engineering/eng-completion-gate/SKILL.md)
 
 </details>
 

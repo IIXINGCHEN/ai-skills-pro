@@ -1,6 +1,6 @@
 # AI Skills Pro
 
-> 按任务选择技能，或安装带依赖的完整工作流。当前候选版本 **2.4.0-rc.1** 包含 **94 个技能**，分为 9 类，50 个允许自动调用，44 个需要手动选择。
+> 按任务选择技能，或安装带依赖的完整工作流。当前候选版本 **2.5.0-rc.1** 包含 **94 个技能**，分为 9 类，50 个允许自动调用，44 个需要手动选择。
 
 [全部任务](CATALOG.zh-CN.md) · [English](README.md) · [更新与迁移](CHANGELOG.md)
 
@@ -68,6 +68,18 @@ claude plugin list
 ~~~
 
 确认列表中插件已启用。在目标项目重新打开 Claude Code，输入 `/ai-skills-pro:research` 加上调研问题。需要分阶段开发时，使用 `/ai-skills-pro:pipe-ship feature-name`，将 `feature-name` 替换为本次任务的短名称。
+
+## Ultracode 深度审查
+
+通过现有技能选择深度模式。下列示例是发给宿主的三次独立请求，编号仅作示例。Claude Code 使用 `/` 前缀；Codex 使用 `$` 调用技能并在请求中写明参数。
+
+~~~text
+/eng-code-review --profile ultracode --scope repo
+/eng-review-fix R1-P1-1 R1-P2-1
+/eng-validate --verify-review
+~~~
+
+先只读审查，再根据同一报告明确授权修复编号，最后独立核对证据。批量修复默认排除 P5 和 P6。二次修复需要重新授权。按需安装完整流程时选择 `--skill eng-review-and-fix`。详见[修复和恢复](docs/engineering/eng-review-fix.md)。
 
 ## 运行和恢复
 

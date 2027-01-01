@@ -3,14 +3,4 @@
 [任务目录](../../CATALOG.zh-CN.md) · [执行说明](../../skills/engineering/eng-code-review/SKILL.md) · 可自动调用
 
 <!-- usage -->
-## What it does
-
-Performs dual-axis code reviews (standards compliance and spec alignment) across git diffs.
-
-## When to reach for it
-
-Type /eng-code-review when reviewing branches, PRs, or uncommitted changes.
-
-## Where it fits
-
-Follows implementation and precedes eng-review-fix.
+Use standard for everyday checks, strict for stricter project criteria, or request `--profile ultracode --scope repo` for a read-only numbered review. Record the scope, round, P0 to P6 priorities, evidence and proposed checks. See [the profile](../../skills/engineering/eng-code-review/references/ultracode-review.md).

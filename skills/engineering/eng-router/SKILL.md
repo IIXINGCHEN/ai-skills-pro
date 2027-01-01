@@ -65,6 +65,8 @@ Choose one entry and check its current invocation policy. For a manual entry, pr
 
 ## Routing rule
 
+Explicit Ultracode review goes to eng-code-review with --profile ultracode. Approved numbered edits go to eng-review-fix. Verification goes to eng-validate with --verify-review. A generic review stays on the standard path.
+
 Choose the smallest skill that completely addresses the task. Prefer a focused reusable skill over a full lifecycle when the task is local. Choose a lifecycle only when its handoffs, gates, or artifacts add value.
 
 ## Checkable Completion Criteria
